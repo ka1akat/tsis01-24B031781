@@ -163,13 +163,36 @@ section { padding-block: 72px; }
 .marquee__item::after { content: "\2731"; color: var(--sky); padding-left: .6em; font-style: normal; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
-/* ===== About ===== */
+/* ===== About: chocolate band, huge running line, photo with a moving ribbon ===== */
 section[data-section="intro"] { padding-top: 0; }
-.about { display: grid; grid-template-columns: minmax(0, 320px) 1fr; gap: 48px; align-items: center; margin-top: 72px; }
-.about__photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border: 1px solid var(--ink); }
-.about__body p { max-width: 62ch; }
+.about2 { background: var(--night); color: #f3e3c9; padding-bottom: 72px; overflow: hidden; }
+.marquee--big { background: transparent; border: 0; padding: 30px 0 6px; }
+.marquee--big .marquee__track { animation-duration: 36s; }
+.marquee--big .marquee__item { font-size: clamp(3rem, 8vw, 7rem); color: var(--sky); line-height: 1.05; }
+.marquee--big .marquee__item::after { color: var(--sand); }
+.about2__stage { position: relative; height: clamp(460px, 44vw, 600px); display: grid; place-items: center; margin-top: 8px; }
+.about2__photo { position: relative; z-index: 2; height: clamp(400px, 38vw, 540px); width: auto; max-width: 80%; object-fit: cover; aspect-ratio: 730 / 912;
+  border: 8px solid #fff8ee; box-shadow: 0 24px 50px rgba(0,0,0,.4); transform: rotate(-2deg); animation: floaty 6s ease-in-out infinite; }
+@keyframes floaty { 50% { transform: rotate(-1deg) translateY(-10px); } }
+.about2__ribbon { position: absolute; left: -6vw; right: -6vw; height: 34px; pointer-events: none;
+  background: repeating-linear-gradient(90deg, var(--sky) 0 46px, #c6e0f7 46px 52px); background-size: 52px 100%;
+  box-shadow: 0 6px 14px rgba(0,0,0,.35); animation: ribbon 2.2s linear infinite; }
+.about2__ribbon--back { top: 34%; z-index: 1; transform: rotate(-3deg); }
+.about2__ribbon--front { top: 74%; z-index: 3; transform: rotate(4deg); opacity: .95; animation-direction: reverse; }
+@keyframes ribbon { to { background-position: 52px 0; } }
+.about2__script { position: absolute; z-index: 4; margin: 0; font-family: var(--hand); font-weight: 600; color: var(--sand);
+  font-size: clamp(2.4rem, 6vw, 5.4rem); text-shadow: 0 3px 10px rgba(0,0,0,.45); }
+.about2__script--l { left: 3%; top: 52%; transform: rotate(-6deg); }
+.about2__script--r { right: 5%; top: 12%; transform: rotate(5deg); }
+.about2__side { position: absolute; z-index: 1; width: clamp(120px, 14vw, 190px); aspect-ratio: 3 / 4; object-fit: cover; border: 6px solid #fff8ee; box-shadow: 0 12px 24px rgba(0,0,0,.35); }
+.about2__side--a { left: 6%; top: 4%; transform: rotate(-9deg); }
+.about2__side--b { right: 7%; bottom: 2%; transform: rotate(7deg); }
+.about2__body { text-align: center; max-width: 760px; margin-top: 40px; }
+.about2__body .title { color: #fff8ee; }
+.about2__body p { color: #eadbc6; }
+.about2__body .links { justify-content: center; }
 .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
-.link-btn { display: inline-block; padding: 8px 20px; border: 1.5px solid var(--ink); border-radius: 999px; text-decoration: none; font-weight: 600; background: var(--white); transition: background .2s, transform .2s; }
+.link-btn { display: inline-block; color: var(--ink); padding: 8px 20px; border: 1.5px solid var(--ink); border-radius: 999px; text-decoration: none; font-weight: 600; background: var(--white); transition: background .2s, transform .2s; }
 .link-btn:hover { background: var(--sky); transform: translateY(-2px); }
 
 /* ===== Education timeline ===== */
@@ -194,10 +217,8 @@ section[data-section="intro"] { padding-top: 0; }
 .award { background: var(--white); border: 1px solid #ddd; border-radius: var(--radius); padding: 16px; transition: transform .25s, box-shadow .25s; }
 .award:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,.08); }
 .award img { border-radius: 8px; margin-bottom: 14px; aspect-ratio: 3 / 2; object-fit: cover; width: 100%; }
+.award img.award__img--top { object-position: 50% 22%; }
 .award p { margin: 0; color: var(--muted); }
-.award--text { background: var(--sky); border-color: var(--ink); display: flex; flex-direction: column; justify-content: center; }
-.award--text p { color: var(--ink); }
-.award__star { font-size: 2.6rem; line-height: 1; margin: 0 0 10px !important; }
 .hobbies { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
 .hobbies li { padding: 6px 16px; border-radius: 999px; background: var(--white); border: 1px solid var(--ink); }
 
@@ -267,6 +288,12 @@ section[data-section="intro"] { padding-top: 0; }
   .site-nav.is-open { display: flex; }
   .site-nav a { padding: 12px 0; border-bottom: 1px solid #4a3426; }
   .lang-switch { margin-left: auto; }
+  .about2__stage { height: 420px; }
+  .about2__side { display: none; }
+  .about2__photo { max-width: 78%; height: 340px; }
+  .about2__script { font-size: 2.2rem; }
+  .about2__script--l { left: 2%; top: 62%; }
+  .about2__script--r { right: 2%; top: 6%; }
   /* collage on phones: fewer, smaller notes around the sticker */
   .collage { height: 760px; background-size: 30px 30px; }
   .note { font-size: 1.05rem; max-width: 24vw; }
@@ -284,10 +311,7 @@ section[data-section="intro"] { padding-top: 0; }
   .doodle--star2 { width: 34px; left: 6%; top: 225px; }
   .doodle--hearts { width: 80px; left: 4%; top: auto; bottom: 40px; }
   .doodle--dombyra { width: 24px; left: 8%; top: 500px; }
-  .about, .timeline, .contact__inner { grid-template-columns: 1fr; }
-  .about { gap: 24px; }
-  .about__photo { max-width: 280px; margin-inline: auto; }
-  .about__body p { text-align: left; }
+  .timeline, .contact__inner { grid-template-columns: 1fr; }
   .subjects, .awards, .cards, .plans { grid-template-columns: 1fr; }
   .circle { width: 72px; height: 72px; font-size: 1rem; }
   .contact__photos { height: 300px; }
@@ -298,9 +322,6 @@ section[data-section="intro"] { padding-top: 0; }
 .circle { animation: bob 3.2s ease-in-out infinite; }
 .circle:nth-child(2) { animation-delay: -.5s; } .circle:nth-child(3) { animation-delay: -1s; }
 .circle:nth-child(4) { animation-delay: -1.5s; } .circle:nth-child(5) { animation-delay: -2s; } .circle:nth-child(6) { animation-delay: -2.5s; }
-.award__star { display: inline-block; animation: twinkle 2.6s ease-in-out infinite; }
-.about__photo { transform: rotate(-2deg); box-shadow: 8px 8px 0 var(--sky); transition: transform .4s; }
-.about__photo:hover { transform: rotate(1deg) scale(1.02); }
 .hobbies li { transition: transform .2s, background .2s; }
 .hobbies li:hover { transform: rotate(-3deg) translateY(-3px); background: var(--sky); }
 .plans li { transition: transform .3s; }

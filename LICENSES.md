@@ -9,7 +9,7 @@ Every item that was not created specifically for this site is listed here.
 | Font Caveat 600 (latin, cyrillic, cyrillic-ext) - `src/assets/fonts/caveat-*.woff2` | npm package @fontsource/caveat 5.3.0 (https://fontsource.org/fonts/caveat) | The Caveat Project Authors (Impallari Type) | SIL Open Font License 1.1 - `src/assets/fonts/OFL-Caveat.txt` |
 | Font Rubik 900 (latin, cyrillic, cyrillic-ext) - `src/assets/fonts/rubik-*.woff2` | npm package @fontsource/rubik 5.3.0 (https://fontsource.org/fonts/rubik) | The Rubik Project Authors (Hubert and Fischer) | SIL Open Font License 1.1 - `src/assets/fonts/OFL-Rubik.txt` |
 | Personal photos `karakat-sticker.webp`, `karakat-about.jpg`, `usa-1.jpg` ... `usa-6.jpg` | My own photos | Karakat Zhaslan | All rights reserved; used with my own consent |
-| Certificate images `cert-juz40-curator.jpg`, `cert-genius-2025.jpg` | Documents issued to me by Juz40 online education centre | Issued to Karakat Zhaslan by Juz40 | Published by the recipient; signatures blurred |
+| Certificate and poster images `juz40-employee-of-month.jpg`, `cert-juz40-curator.jpg`, `cert-genius-2025.jpg` | Documents issued to me by Juz40 online education centre | Issued to Karakat Zhaslan by Juz40 | Published by the recipient; signatures blurred |
 | `favicon.svg`, SVG doodles in the hero (stars, hearts, paper plane, dombyra, music note, arrows, tape), CSS project-card pictures, wireframes, diagrams | Created for this project | Karakat Zhaslan | Same as the rest of the repository |
 | HTML, CSS and JavaScript code | Written for this project with help of Claude (Anthropic), reviewed by me | Karakat Zhaslan | Same as the rest of the repository |
 

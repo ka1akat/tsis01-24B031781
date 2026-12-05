@@ -21,6 +21,7 @@ Images (all photos show me; I am the owner of the personal photos):
 - `karakat-sticker.webp` - studio portrait, background removed so it looks like a sticker. Owner: Karakat Zhaslan. Taken at a photo session for my personal use; I use it with my own consent.
 - `karakat-about.jpg` - photo with flowers in a restaurant. Owner: Karakat Zhaslan. Other guests in the background were blurred so they cannot be recognised.
 - `usa-1.jpg` to `usa-6.jpg` - my photos from summer 2026 in the USA (New York and the ocean coast). Owner: Karakat Zhaslan. Strangers in the globe photo were cropped out; other passers-by are small and not identifiable.
+- `juz40-employee-of-month.jpg` - Juz40 "Employee of the Month" poster with my photo, name and position. Issued about me by Juz40; the bonus amount printed at the bottom was cropped out.
 - `cert-juz40-curator.jpg` - certificate from Juz40 online education centre. Issued to me; signatures of the two signers were blurred.
 - `cert-genius-2025.jpg` - letter of thanks from Juz40 (GENIUS 2025). Issued to me; the signature was blurred.
 
@@ -47,6 +48,7 @@ Private (exists, but not published):
 Omitted (never published anywhere):
 - Phone number, home address, date of birth.
 - GPA, grades and transcripts.
+- The bonus amount on the Employee of the Month poster (financial information).
 - Passport, visa and other documents.
 - The Juz40 weekly award slide: it shows another person's name on top of my photo and attendance statistics of my students' group, so it was not used.
 - A photo in a cafe that I first used for About me: replaced by a better one.
