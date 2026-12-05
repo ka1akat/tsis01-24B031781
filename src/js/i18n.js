@@ -35,7 +35,7 @@ const I18N = {
     "about.marq": "Karakat Zhaslan",
     "about.pill": "About me",
     "about.title": "Hi, I'm Karakat!",
-    "about.text": "I am a third-year Information Systems student at Kazakh-British Technical University in Almaty. I like to understand how systems work from the inside: how code is built, tested, delivered and kept running. Right now I am learning DevOps - Docker, CI/CD, Ansible and Terraform - and I add every practice task to my GitHub portfolio. I finished school in Shu and I play the dombyra. Besides studying, I worked at the Juz40 online education centre, where I started as a curator and was promoted to manager.",
+    "about.text": "I am a third-year Information Systems student at Kazakh-British Technical University in Almaty. I like to understand how systems work from the inside: how code is built, tested, delivered and kept running. Right now I am taking part in two internship programmes: the IGM Elevate Internship Program'26 at IGM Advisers Group and the a1qa training in AI-powered quality engineering. I also study DevOps - Docker, CI/CD, Ansible and Terraform - and add my practice tasks to GitHub. I finished school in Shu and I play the dombyra. Besides studying, I worked at the Juz40 online education centre, where I started as a curator and was promoted to manager.",
     "about.alt": "Karakat smiling with a big bouquet of pink roses",
 
     "edu.pill": "Education",
@@ -155,7 +155,7 @@ const I18N = {
     "about.marq": "Каракат Жаслан",
     "about.pill": "Обо мне",
     "about.title": "Привет, я Каракат!",
-    "about.text": "Я студентка третьего курса направления «Информационные системы» в Казахстанско-Британском техническом университете в Алматы. Мне интересно понимать, как системы устроены изнутри: как код собирается, тестируется, доставляется и продолжает работать. Сейчас я изучаю DevOps - Docker, CI/CD, Ansible и Terraform - и добавляю каждую практическую задачу в своё портфолио на GitHub. Школу я окончила в городе Шу, играю на домбре. Помимо учёбы я работала в онлайн-образовательном центре Juz40: начала куратором и получила повышение до менеджера.",
+    "about.text": "Я студентка третьего курса направления «Информационные системы» в Казахстанско-Британском техническом университете в Алматы. Мне интересно понимать, как системы устроены изнутри: как код собирается, тестируется, доставляется и продолжает работать. Сейчас я прохожу две стажировки: IGM Elevate Internship Program'26 в IGM Advisers Group и обучение a1qa по AI-powered quality engineering. Ещё я изучаю DevOps - Docker, CI/CD, Ansible и Terraform - и выкладываю практические задания на GitHub. Школу я окончила в городе Шу, играю на домбре. Помимо учёбы я работала в онлайн-образовательном центре Juz40: начала куратором и получила повышение до менеджера.",
     "about.alt": "Каракат улыбается с большим букетом розовых роз",
 
     "edu.pill": "Образование",
@@ -275,7 +275,7 @@ const I18N = {
     "about.marq": "Қарақат Жаслан",
     "about.pill": "Мен туралы",
     "about.title": "Сәлем, мен Қарақатпын!",
-    "about.text": "Мен Алматыдағы Қазақстан-Британ техникалық университетінде «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Жүйелердің ішкі құрылымын түсіну маған қызық: код қалай жиналады, тексеріледі, жеткізіледі және үздіксіз жұмыс істейді. Қазір DevOps үйреніп жүрмін - Docker, CI/CD, Ansible және Terraform - әр практикалық тапсырманы GitHub портфолиома қосып отырамын. Мектепті Шу қаласында бітірдім, домбыра тартамын. Оқумен қатар Juz40 онлайн білім беру орталығында жұмыс істедім: куратор болып бастап, менеджер қызметіне көтерілдім.",
+    "about.text": "Мен Алматыдағы Қазақстан-Британ техникалық университетінде «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Жүйелердің ішкі құрылымын түсіну маған қызық: код қалай жиналады, тексеріледі, жеткізіледі және үздіксіз жұмыс істейді. Қазір екі тағылымдамадан өтіп жүрмін: IGM Advisers Group-тағы IGM Elevate Internship Program'26 және a1qa-ның AI-powered quality engineering оқуы. Сондай-ақ DevOps үйреніп жүрмін - Docker, CI/CD, Ansible және Terraform - практикалық тапсырмаларды GitHub-қа саламын. Мектепті Шу қаласында бітірдім, домбыра тартамын. Оқумен қатар Juz40 онлайн білім беру орталығында жұмыс істедім: куратор болып бастап, менеджер қызметіне көтерілдім.",
     "about.alt": "Үлкен қызғылт раушан гүл шоғымен күліп отырған Қарақат",
 
     "edu.pill": "Білім",
