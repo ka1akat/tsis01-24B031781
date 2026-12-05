@@ -18,15 +18,15 @@ Text content (author and owner: Karakat Zhaslan; written with help from Claude a
 - Page metadata: title and meta description (`meta.*`).
 
 Images (all photos show me; I am the owner of the personal photos):
-- `karakat-portrait.jpg` - studio portrait. Owner: Karakat Zhaslan. Taken by a photographer at a photo session for my personal use; I use it with my own consent.
-- `karakat-about.jpg` - photo in a cafe in Almaty. Owner: Karakat Zhaslan. The edge with another visitor was cropped out.
+- `karakat-sticker.webp` - studio portrait, background removed so it looks like a sticker. Owner: Karakat Zhaslan. Taken at a photo session for my personal use; I use it with my own consent.
+- `karakat-about.jpg` - photo with flowers in a restaurant. Owner: Karakat Zhaslan. Other guests in the background were blurred so they cannot be recognised.
 - `usa-1.jpg` to `usa-6.jpg` - my photos from summer 2026 in the USA (New York and the ocean coast). Owner: Karakat Zhaslan. Strangers in the globe photo were cropped out; other passers-by are small and not identifiable.
 - `cert-juz40-curator.jpg` - certificate from Juz40 online education centre. Issued to me; signatures of the two signers were blurred.
 - `cert-genius-2025.jpg` - letter of thanks from Juz40 (GENIUS 2025). Issued to me; the signature was blurred.
 
 Other assets:
-- Fonts Cormorant Garamond and Source Sans 3 - SIL Open Font License 1.1, self-hosted from the @fontsource npm packages (see LICENSES.md).
-- `favicon.svg` and the coloured project-card pictures - drawn in CSS/SVG for this site, owner Karakat Zhaslan.
+- Fonts Cormorant Garamond, Source Sans 3, Caveat and Rubik - SIL Open Font License 1.1, self-hosted from the @fontsource npm packages (see LICENSES.md).
+- `favicon.svg`, the hero doodles (stars, hearts, paper plane, dombyra, music note, arrows, tape) and the coloured project-card pictures - drawn in CSS/SVG for this site, owner Karakat Zhaslan.
 - No icons, logos or images from other websites are used. Brand names (LinkedIn, GitHub) are written as plain text links, not logos.
 
 ## Public / private / omitted
@@ -49,12 +49,12 @@ Omitted (never published anywhere):
 - GPA, grades and transcripts.
 - Passport, visa and other documents.
 - The Juz40 weekly award slide: it shows another person's name on top of my photo and attendance statistics of my students' group, so it was not used.
-- A photo with roses in a restaurant: other guests are clearly visible in the background.
+- A photo in a cafe that I first used for About me: replaced by a better one.
 - The design reference screenshots: they contain another person's photos and brand logos.
 
 ## Permissions
 
-- All photos show only me; people in the background were cropped out or are too small to be recognised, so no permission from other people was needed.
+- All photos show only me; people in the background were cropped out, blurred or are too small to be recognised, so no permission from other people was needed.
 - The certificates are documents issued to me. They contain the names of the people who signed them as officials of Juz40 (a public role); their handwritten signatures were blurred.
 - No information about other people (classmates, teammates, family) is published. The team project card names no team members.
 

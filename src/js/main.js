@@ -36,7 +36,31 @@
     document.querySelectorAll("[data-lang]").forEach(function (btn) {
       btn.setAttribute("aria-pressed", btn.getAttribute("data-lang") === lang ? "true" : "false");
     });
+    buildRansom();
     saveLang(lang);
+  }
+
+  /* ---------- Ransom-note name: every letter on its own paper piece ---------- */
+
+  // Fixed (not random) tilts and case changes, so the name looks the same on every visit.
+  var TILTS = [-6, 4, -3, 7, -5, 3, -8, 5, -2, 6];
+  var UPPER = [false, true, true, false, true, false, true, true, false, true];
+
+  function buildRansom() {
+    var el = document.querySelector(".ransom");
+    if (!el) return;
+    var word = el.textContent.trim();
+    el.setAttribute("aria-label", word);
+    el.textContent = "";
+    Array.prototype.forEach.call(word, function (ch, i) {
+      var s = document.createElement("span");
+      s.className = "ransom__l ransom__l--" + (i % 5);
+      s.setAttribute("aria-hidden", "true");
+      s.style.setProperty("--r", TILTS[i % TILTS.length] + "deg");
+      s.style.setProperty("--i", i);
+      s.textContent = UPPER[i % UPPER.length] ? ch.toUpperCase() : ch.toLowerCase();
+      el.appendChild(s);
+    });
   }
 
   document.querySelectorAll("[data-lang]").forEach(function (btn) {
