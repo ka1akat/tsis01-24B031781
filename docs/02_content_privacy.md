@@ -73,4 +73,4 @@ Account security. The site is connected to my GitHub, InfinityFree and Claude ac
 
 ## Contact method
 
-Visitors contact me by email, through LinkedIn messages or on GitHub. The email is a separate Gmail address that I use for study and job search, not a private or family address, and Gmail filters spam; the phone number is not published. There is no contact form, so the site does not collect or store any visitor data. Risk accepted: a published email can receive spam; if that becomes a problem I can replace it with a LinkedIn-only contact.
+Visitors contact me by email, through LinkedIn messages or on GitHub. Gmail filters spam, and the phone number is not published. There is no contact form, so the site does not collect or store any visitor data. Risk accepted: a published email can receive spam; if that becomes a problem I can replace it with a LinkedIn-only contact.
