@@ -87,54 +87,68 @@
   nav.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", closeMenu); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeMenu(); });
 
-  /* ---------- Photo journal (3D card stack) ---------- */
+  /* ---------- Photo journal: digital camera + film strip ---------- */
 
-  var journal = document.querySelector(".journal");
-  if (journal) {
-    var cards = Array.prototype.slice.call(journal.querySelectorAll(".journal__card"));
-    var current = 0;
-    var timer = null;
-    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var cam = document.querySelector(".cam");
+  if (cam) {
+    var frames = Array.prototype.slice.call(cam.querySelectorAll(".film__frame"));
+    var camImg = cam.querySelector(".cam__img");
+    var count = cam.querySelector(".cam__count");
+    var flash = cam.querySelector(".cam__flash");
+    var shot = 0;
+    var camTimer = null;
+    var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    function render() {
-      var n = cards.length;
-      cards.forEach(function (card, i) {
-        // offset = distance from the current card, wrapped around: -2, -1, 0, 1, 2 ...
-        var offset = ((i - current) % n + n) % n;
-        if (offset > n / 2) offset -= n;
-        card.style.setProperty("--offset", offset);
-        card.style.setProperty("--abs", Math.abs(offset));
-        card.classList.toggle("is-active", offset === 0);
-        card.setAttribute("aria-hidden", offset === 0 ? "false" : "true");
-      });
+    function showShot(i) {
+      shot = (i + frames.length) % frames.length;
+      var thumb = frames[shot].querySelector("img");
+      var key = thumb.getAttribute("data-i18n-alt");
+      camImg.src = thumb.getAttribute("src");
+      camImg.setAttribute("data-i18n-alt", key);            // so a later language switch keeps the right text
+      camImg.alt = I18N[document.documentElement.lang][key] || thumb.alt;
+      count.textContent = (shot + 1) + " / " + frames.length;
+      frames.forEach(function (f, n) { f.setAttribute("aria-pressed", n === shot ? "true" : "false"); });
+      if (!still) { flash.classList.remove("is-on"); void flash.offsetWidth; flash.classList.add("is-on"); }
     }
-    function go(step) { current = (current + step + cards.length) % cards.length; render(); }
-    function start() { if (!reduceMotion && !timer) timer = setInterval(function () { go(1); }, 3500); }
-    function stop() { clearInterval(timer); timer = null; }
+    function camStart() { if (!still && !camTimer) camTimer = setInterval(function () { showShot(shot + 1); }, 4000); }
+    function camStop() { clearInterval(camTimer); camTimer = null; }
 
-    journal.querySelector(".journal__prev").addEventListener("click", function () { go(-1); });
-    journal.querySelector(".journal__next").addEventListener("click", function () { go(1); });
-    cards.forEach(function (card, i) {
-      card.addEventListener("click", function () { current = i; render(); });
-    });
-    journal.addEventListener("mouseenter", stop);
-    journal.addEventListener("mouseleave", start);
-    journal.addEventListener("focusin", stop);
-    journal.addEventListener("focusout", start);
+    cam.querySelector(".cam__prev").addEventListener("click", function () { showShot(shot - 1); });
+    cam.querySelector(".cam__next").addEventListener("click", function () { showShot(shot + 1); });
+    frames.forEach(function (f, n) { f.addEventListener("click", function () { showShot(n); }); });
+    cam.addEventListener("mouseenter", camStop);
+    cam.addEventListener("mouseleave", camStart);
+    cam.addEventListener("focusin", camStop);
+    cam.addEventListener("focusout", camStart);
 
-    // Swipe on touch screens
-    var startX = null;
-    journal.addEventListener("touchstart", function (e) { startX = e.touches[0].clientX; stop(); }, { passive: true });
-    journal.addEventListener("touchend", function (e) {
-      if (startX === null) return;
-      var dx = e.changedTouches[0].clientX - startX;
-      if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1);
-      startX = null; start();
+    var sx = null;
+    var screen = cam.querySelector(".cam__screen");
+    screen.addEventListener("touchstart", function (e) { sx = e.touches[0].clientX; camStop(); }, { passive: true });
+    screen.addEventListener("touchend", function (e) {
+      if (sx === null) return;
+      var dx = e.changedTouches[0].clientX - sx;
+      if (Math.abs(dx) > 40) showShot(shot + (dx < 0 ? 1 : -1));
+      sx = null; camStart();
     });
 
-    render();
-    start();
+    frames.forEach(function (f, n) { f.setAttribute("aria-pressed", n === 0 ? "true" : "false"); });
+    camStart();
   }
+
+  /* ---------- Subject flip cards: hover on desktop, tap or Enter/Space anywhere ---------- */
+
+  document.querySelectorAll(".flip").forEach(function (card) {
+    card.setAttribute("role", "button");
+    card.setAttribute("aria-pressed", "false");
+    function toggle() {
+      var on = card.classList.toggle("is-flipped");
+      card.setAttribute("aria-pressed", on ? "true" : "false");
+    }
+    card.addEventListener("click", toggle);
+    card.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
+    });
+  });
 
   /* ---------- Reveal sections on scroll ---------- */
 
