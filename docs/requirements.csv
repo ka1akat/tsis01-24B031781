@@ -1,7 +1,7 @@
 id,type,parent,text,priority,iteration
 FR-01,FR,,Visitor can switch between Kazakh Russian and English on every main page,high,1
 FR-02,FR,,Home page shows a short introduction with name photo and role,high,1
-FR-03,FR,,Education section shows KBTU the Computer Science major and the previous school (Lyceum Zhibek Zholy Shu 2024),high,1
+FR-03,FR,,Education section shows KBTU the Information Systems major and the previous school (Lyceum Zhibek Zholy Shu 2024),high,1
 FR-04,FR,,Subjects section lists completed subjects and the N-Factorial Data Analytics course with short accurate descriptions,high,1
 FR-05,FR,,Activities section shows hobbies achievements and extracurricular activities including the Juz40 award,medium,1
 FR-06,FR,,Projects section shows projects with links only to public repositories,medium,1

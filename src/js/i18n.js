@@ -6,8 +6,8 @@
  */
 const I18N = {
   en: {
-    "meta.title": "Karakat Zhaslan - Computer Science student at KBTU",
-    "meta.desc": "Personal website of Karakat Zhaslan, a 3rd-year Computer Science student at KBTU and a future DevOps engineer.",
+    "meta.title": "Karakat Zhaslan - Information Systems student at KBTU",
+    "meta.desc": "Personal website of Karakat Zhaslan, a 3rd-year Information Systems student at KBTU.",
     "skip": "Skip to content",
     "menu": "Open menu",
     "langs": "Choose language",
@@ -23,7 +23,7 @@ const I18N = {
     "hero.about": "about",
     "hero.made": "hand-made by Karakat <3",
     "hero.n1": "Future DevOps engineer",
-    "hero.n2": "3rd-year CS student @ KBTU",
+    "hero.n2": "3rd-year IS student @ KBTU",
     "hero.n3": "plays the dombyra",
     "hero.n4": "learning Chinese",
     "hero.n5": "Work and Travel USA 2026",
@@ -35,14 +35,14 @@ const I18N = {
     "about.marq": "Karakat Zhaslan",
     "about.pill": "About me",
     "about.title": "Hi, I'm Karakat!",
-    "about.text": "I am a third-year Computer Science student at Kazakh-British Technical University in Almaty. I like to understand how systems work from the inside: how code is built, tested, delivered and kept running. Right now I am learning DevOps - Docker, CI/CD, Ansible and Terraform - and I add every practice task to my GitHub portfolio. I finished school in Shu and I play the dombyra. Besides studying, I worked at the Juz40 online education centre, where I started as a curator and was promoted to manager.",
+    "about.text": "I am a third-year Information Systems student at Kazakh-British Technical University in Almaty. I like to understand how systems work from the inside: how code is built, tested, delivered and kept running. Right now I am learning DevOps - Docker, CI/CD, Ansible and Terraform - and I add every practice task to my GitHub portfolio. I finished school in Shu and I play the dombyra. Besides studying, I worked at the Juz40 online education centre, where I started as a curator and was promoted to manager.",
     "about.alt": "Karakat smiling with a big bouquet of pink roses",
 
     "edu.pill": "Education",
     "edu.title": "Where I study",
     "edu.kbtu.years": "2024 - present",
     "edu.kbtu.name": "Kazakh-British Technical University (KBTU), Almaty",
-    "edu.kbtu.text": "Bachelor's programme in Computer Science, now in the 3rd year. Main areas: programming, web development, networks, databases, machine learning and DevOps.",
+    "edu.kbtu.text": "Bachelor's programme in Information Systems, now in the 3rd year. Main areas: programming, web development, networks, databases, machine learning and DevOps.",
     "edu.school.years": "Graduated in 2024",
     "edu.school.name": "Lyceum \"Zhibek Zholy\", Shu",
     "edu.school.text": "Here I finished my secondary education before entering KBTU in 2024.",
@@ -120,15 +120,14 @@ const I18N = {
     "contact.title": "Get in touch",
     "contact.text": "I am open to internship offers where I can learn and grow. Write to me by email or on LinkedIn.",
 
-    "contact.mail": "Email:",
     "privacy.title": "Privacy",
     "privacy.text": "This site uses no cookies, analytics or forms; your language choice is saved only in your browser.",
     "footer.top": "Back to top"
   },
 
   ru: {
-    "meta.title": "Каракат Жаслан - студентка Computer Science в КБТУ",
-    "meta.desc": "Личный сайт Каракат Жаслан, студентки 3 курса Computer Science в КБТУ и будущего DevOps-инженера.",
+    "meta.title": "Каракат Жаслан - студентка КБТУ, «Информационные системы»",
+    "meta.desc": "Личный сайт Каракат Жаслан, студентки 3 курса КБТУ по направлению «Информационные системы».",
     "skip": "Перейти к содержанию",
     "menu": "Открыть меню",
     "langs": "Выбор языка",
@@ -144,7 +143,7 @@ const I18N = {
     "hero.about": "знакомьтесь",
     "hero.made": "сделано с любовью, Каракат <3",
     "hero.n1": "Будущий DevOps-инженер",
-    "hero.n2": "Студентка 3 курса CS в КБТУ",
+    "hero.n2": "Студентка 3 курса ИС в КБТУ",
     "hero.n3": "играю на домбре",
     "hero.n4": "учу китайский",
     "hero.n5": "Work and Travel USA 2026",
@@ -156,14 +155,14 @@ const I18N = {
     "about.marq": "Каракат Жаслан",
     "about.pill": "Обо мне",
     "about.title": "Привет, я Каракат!",
-    "about.text": "Я студентка третьего курса Computer Science в Казахстанско-Британском техническом университете в Алматы. Мне интересно понимать, как системы устроены изнутри: как код собирается, тестируется, доставляется и продолжает работать. Сейчас я изучаю DevOps - Docker, CI/CD, Ansible и Terraform - и добавляю каждую практическую задачу в своё портфолио на GitHub. Школу я окончила в городе Шу, играю на домбре. Помимо учёбы я работала в онлайн-образовательном центре Juz40: начала куратором и получила повышение до менеджера.",
+    "about.text": "Я студентка третьего курса направления «Информационные системы» в Казахстанско-Британском техническом университете в Алматы. Мне интересно понимать, как системы устроены изнутри: как код собирается, тестируется, доставляется и продолжает работать. Сейчас я изучаю DevOps - Docker, CI/CD, Ansible и Terraform - и добавляю каждую практическую задачу в своё портфолио на GitHub. Школу я окончила в городе Шу, играю на домбре. Помимо учёбы я работала в онлайн-образовательном центре Juz40: начала куратором и получила повышение до менеджера.",
     "about.alt": "Каракат улыбается с большим букетом розовых роз",
 
     "edu.pill": "Образование",
     "edu.title": "Где я учусь",
     "edu.kbtu.years": "2024 - сейчас",
     "edu.kbtu.name": "Казахстанско-Британский технический университет (КБТУ), Алматы",
-    "edu.kbtu.text": "Бакалавриат по Computer Science, сейчас 3 курс. Основные направления: программирование, веб-разработка, сети, базы данных, машинное обучение и DevOps.",
+    "edu.kbtu.text": "Бакалавриат по направлению «Информационные системы», сейчас 3 курс. Основные направления: программирование, веб-разработка, сети, базы данных, машинное обучение и DevOps.",
     "edu.school.years": "Окончила в 2024",
     "edu.school.name": "Лицей «Жібек жолы», г. Шу",
     "edu.school.text": "Здесь я получила среднее образование и в 2024 году поступила в КБТУ.",
@@ -241,15 +240,14 @@ const I18N = {
     "contact.title": "Связаться со мной",
     "contact.text": "Я открыта к предложениям стажировки, где смогу учиться и расти. Пишите мне на почту или в LinkedIn.",
 
-    "contact.mail": "Почта:",
     "privacy.title": "Конфиденциальность",
     "privacy.text": "Сайт не использует cookies, аналитику и формы; выбранный язык сохраняется только в вашем браузере.",
     "footer.top": "Наверх"
   },
 
   kk: {
-    "meta.title": "Қарақат Жаслан - ҚБТУ-дың Computer Science студенті",
-    "meta.desc": "Қарақат Жасланның жеке сайты: ҚБТУ-дың Computer Science мамандығының 3-курс студенті және болашақ DevOps-инженер.",
+    "meta.title": "Қарақат Жаслан - ҚБТУ, «Ақпараттық жүйелер» студенті",
+    "meta.desc": "Қарақат Жасланның жеке сайты: ҚБТУ-дың «Ақпараттық жүйелер» мамандығының 3-курс студенті.",
     "skip": "Мазмұнға өту",
     "menu": "Мәзірді ашу",
     "langs": "Тілді таңдау",
@@ -265,7 +263,7 @@ const I18N = {
     "hero.about": "танысыңыз",
     "hero.made": "сүйіспеншілікпен жасаған - Қарақат <3",
     "hero.n1": "Болашақ DevOps-инженер",
-    "hero.n2": "ҚБТУ, CS, 3-курс студенті",
+    "hero.n2": "ҚБТУ, АЖ, 3-курс студенті",
     "hero.n3": "домбыра тартамын",
     "hero.n4": "қытай тілін үйренемін",
     "hero.n5": "Work and Travel USA 2026",
@@ -277,14 +275,14 @@ const I18N = {
     "about.marq": "Қарақат Жаслан",
     "about.pill": "Мен туралы",
     "about.title": "Сәлем, мен Қарақатпын!",
-    "about.text": "Мен Алматыдағы Қазақстан-Британ техникалық университетінде Computer Science мамандығы бойынша үшінші курста оқимын. Жүйелердің ішкі құрылымын түсіну маған қызық: код қалай жиналады, тексеріледі, жеткізіледі және үздіксіз жұмыс істейді. Қазір DevOps үйреніп жүрмін - Docker, CI/CD, Ansible және Terraform - әр практикалық тапсырманы GitHub портфолиома қосып отырамын. Мектепті Шу қаласында бітірдім, домбыра тартамын. Оқумен қатар Juz40 онлайн білім беру орталығында жұмыс істедім: куратор болып бастап, менеджер қызметіне көтерілдім.",
+    "about.text": "Мен Алматыдағы Қазақстан-Британ техникалық университетінде «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Жүйелердің ішкі құрылымын түсіну маған қызық: код қалай жиналады, тексеріледі, жеткізіледі және үздіксіз жұмыс істейді. Қазір DevOps үйреніп жүрмін - Docker, CI/CD, Ansible және Terraform - әр практикалық тапсырманы GitHub портфолиома қосып отырамын. Мектепті Шу қаласында бітірдім, домбыра тартамын. Оқумен қатар Juz40 онлайн білім беру орталығында жұмыс істедім: куратор болып бастап, менеджер қызметіне көтерілдім.",
     "about.alt": "Үлкен қызғылт раушан гүл шоғымен күліп отырған Қарақат",
 
     "edu.pill": "Білім",
     "edu.title": "Қайда оқимын",
     "edu.kbtu.years": "2024 - қазір",
     "edu.kbtu.name": "Қазақстан-Британ техникалық университеті (ҚБТУ), Алматы",
-    "edu.kbtu.text": "Computer Science бакалавриаты, қазір 3-курс. Негізгі бағыттар: бағдарламалау, веб-әзірлеу, желілер, деректер қоры, машиналық оқыту және DevOps.",
+    "edu.kbtu.text": "«Ақпараттық жүйелер» бакалавриаты, қазір 3-курс. Негізгі бағыттар: бағдарламалау, веб-әзірлеу, желілер, деректер қоры, машиналық оқыту және DevOps.",
     "edu.school.years": "2024 жылы бітірдім",
     "edu.school.name": "«Жібек жолы» лицейі, Шу қаласы",
     "edu.school.text": "Осында орта білім алып, 2024 жылы ҚБТУ-ға түстім.",
@@ -362,7 +360,6 @@ const I18N = {
     "contact.title": "Хабарласыңыз",
     "contact.text": "Үйреніп, дами алатын тағылымдама ұсыныстарына ашықпын. Маған поштаға немесе LinkedIn арқылы жазыңыз.",
 
-    "contact.mail": "Пошта:",
     "privacy.title": "Құпиялылық",
     "privacy.text": "Сайт cookie, аналитика немесе формаларды қолданбайды; таңдалған тіл тек сіздің браузеріңізде сақталады.",
     "footer.top": "Жоғары"

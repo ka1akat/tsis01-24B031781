@@ -10,7 +10,7 @@ The full list of requirements with stable IDs is in [requirements.csv](requireme
 
 ## User goals
 
-- Quickly understand who I am: a 3rd-year Computer Science student at KBTU.
+- Quickly understand who I am: a 3rd-year Information Systems student at KBTU.
 - See my education, completed subjects, projects and achievements.
 - Find out my career plans (DevOps engineer, master's degree in China).
 - Contact me through professional links without seeing my private data.
