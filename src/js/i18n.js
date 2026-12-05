@@ -32,6 +32,7 @@ const I18N = {
     "hero.stack": "My DevOps toolbox",
     "hero.alt": "Karakat Zhaslan in a black dress, cut out like a sticker",
 
+    "about.marq": "Karakat Zhaslan",
     "about.pill": "About me",
     "about.title": "Hi, I'm Karakat!",
     "about.text": "I am a third-year Computer Science student at Kazakh-British Technical University in Almaty. I like to understand how systems work from the inside: how code is built, tested, delivered and kept running. Right now I am learning DevOps - Docker, CI/CD, Ansible and Terraform - and I add every practice task to my GitHub portfolio. I finished school in Shu, I play the dombyra and I love Kazakh culture.",
@@ -46,6 +47,9 @@ const I18N = {
     "edu.school.name": "Lyceum \"Zhibek Zholy\", Shu",
     "edu.school.text": "Here I finished my secondary education before entering KBTU in 2024.",
 
+    "edu.juz.years": "Courses",
+    "edu.juz.name": "Juz40 online education centre",
+    "edu.juz.text": "I studied at Juz40 in the Informatics and Mathematics track.",
     "subj.pill": "Learning portfolio",
     "subj.title": "subjects I have completed",
     "subj.now": "current semester",
@@ -115,10 +119,11 @@ const I18N = {
 
     "contact.pill": "Contact",
     "contact.title": "Get in touch",
-    "contact.text": "I am open to internship offers in DevOps and backend development. The easiest way to reach me is LinkedIn.",
+    "contact.text": "I am open to internship offers in DevOps and backend development. Write to me by email or on LinkedIn.",
 
+    "contact.mail": "Email:",
     "privacy.title": "Privacy",
-    "privacy.text": "This website uses no cookies, analytics or forms and collects no personal data. Your language choice is saved only in your own browser (localStorage). I do not publish my phone number, address, grades or documents; signatures on certificates are hidden.",
+    "privacy.text": "This site uses no cookies, analytics or forms; your language choice is saved only in your browser.",
     "footer.top": "Back to top"
   },
 
@@ -149,6 +154,7 @@ const I18N = {
     "hero.stack": "Мой DevOps-набор",
     "hero.alt": "Каракат Жаслан в чёрном платье, вырезанная как стикер",
 
+    "about.marq": "Каракат Жаслан",
     "about.pill": "Обо мне",
     "about.title": "Привет, я Каракат!",
     "about.text": "Я студентка третьего курса Computer Science в Казахстанско-Британском техническом университете в Алматы. Мне интересно понимать, как системы устроены изнутри: как код собирается, тестируется, доставляется и продолжает работать. Сейчас я изучаю DevOps - Docker, CI/CD, Ansible и Terraform - и добавляю каждую практическую задачу в своё портфолио на GitHub. Школу я окончила в городе Шу, играю на домбре и люблю казахскую культуру.",
@@ -163,6 +169,9 @@ const I18N = {
     "edu.school.name": "Лицей «Жібек жолы», г. Шу",
     "edu.school.text": "Здесь я получила среднее образование и в 2024 году поступила в КБТУ.",
 
+    "edu.juz.years": "Курсы",
+    "edu.juz.name": "Онлайн-образовательный центр Juz40",
+    "edu.juz.text": "Я училась в Juz40 по направлению «Информатика и математика».",
     "subj.pill": "Учебное портфолио",
     "subj.title": "пройденные предметы",
     "subj.now": "текущий семестр",
@@ -232,10 +241,11 @@ const I18N = {
 
     "contact.pill": "Контакты",
     "contact.title": "Связаться со мной",
-    "contact.text": "Я открыта к предложениям стажировки в DevOps и backend-разработке. Удобнее всего написать мне в LinkedIn.",
+    "contact.text": "Я открыта к предложениям стажировки в DevOps и backend-разработке. Пишите мне на почту или в LinkedIn.",
 
+    "contact.mail": "Почта:",
     "privacy.title": "Конфиденциальность",
-    "privacy.text": "Этот сайт не использует cookies, аналитику и формы и не собирает персональные данные. Выбранный язык сохраняется только в вашем браузере (localStorage). Я не публикую номер телефона, адрес, оценки и документы; подписи на сертификатах скрыты.",
+    "privacy.text": "Сайт не использует cookies, аналитику и формы; выбранный язык сохраняется только в вашем браузере.",
     "footer.top": "Наверх"
   },
 
@@ -266,6 +276,7 @@ const I18N = {
     "hero.stack": "Менің DevOps құралдарым",
     "hero.alt": "Қара көйлекті Қарақат Жаслан, стикер сияқты қиып алынған",
 
+    "about.marq": "Қарақат Жаслан",
     "about.pill": "Мен туралы",
     "about.title": "Сәлем, мен Қарақатпын!",
     "about.text": "Мен Алматыдағы Қазақстан-Британ техникалық университетінде Computer Science мамандығы бойынша үшінші курста оқимын. Жүйелердің ішкі құрылымын түсіну маған қызық: код қалай жиналады, тексеріледі, жеткізіледі және үздіксіз жұмыс істейді. Қазір DevOps үйреніп жүрмін - Docker, CI/CD, Ansible және Terraform - әр практикалық тапсырманы GitHub портфолиома қосып отырамын. Мектепті Шу қаласында бітірдім, домбыра тартамын және қазақ мәдениетін жақсы көремін.",
@@ -280,6 +291,9 @@ const I18N = {
     "edu.school.name": "«Жібек жолы» лицейі, Шу қаласы",
     "edu.school.text": "Осында орта білім алып, 2024 жылы ҚБТУ-ға түстім.",
 
+    "edu.juz.years": "Курстар",
+    "edu.juz.name": "Juz40 онлайн білім беру орталығы",
+    "edu.juz.text": "Juz40 орталығында «Информатика және математика» бағыты бойынша оқыдым.",
     "subj.pill": "Оқу портфолиосы",
     "subj.title": "өткен пәндерім",
     "subj.now": "ағымдағы семестр",
@@ -349,10 +363,11 @@ const I18N = {
 
     "contact.pill": "Байланыс",
     "contact.title": "Хабарласыңыз",
-    "contact.text": "DevOps және backend-әзірлеу бағытындағы тағылымдама ұсыныстарына ашықпын. Маған LinkedIn арқылы жазған ыңғайлы.",
+    "contact.text": "DevOps және backend-әзірлеу бағытындағы тағылымдама ұсыныстарына ашықпын. Маған поштаға немесе LinkedIn арқылы жазыңыз.",
 
+    "contact.mail": "Пошта:",
     "privacy.title": "Құпиялылық",
-    "privacy.text": "Бұл сайт cookie, аналитика немесе формаларды қолданбайды және жеке деректерді жинамайды. Таңдалған тіл тек сіздің браузеріңізде (localStorage) сақталады. Мен телефон нөмірімді, мекенжайымды, бағаларымды және құжаттарымды жарияламаймын; сертификаттардағы қолтаңбалар жасырылған.",
+    "privacy.text": "Сайт cookie, аналитика немесе формаларды қолданбайды; таңдалған тіл тек сіздің браузеріңізде сақталады.",
     "footer.top": "Жоғары"
   }
 };

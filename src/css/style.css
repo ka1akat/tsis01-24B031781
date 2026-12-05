@@ -180,10 +180,10 @@ section[data-section="intro"] { padding-top: 0; }
 .about2__ribbon--back { top: 34%; z-index: 1; transform: rotate(-3deg); }
 .about2__ribbon--front { top: 74%; z-index: 3; transform: rotate(4deg); opacity: .95; animation-direction: reverse; }
 @keyframes ribbon { to { background-position: 52px 0; } }
-.about2__script { position: absolute; z-index: 4; margin: 0; font-family: var(--hand); font-weight: 600; color: var(--sand);
-  font-size: clamp(2.4rem, 6vw, 5.4rem); text-shadow: 0 3px 10px rgba(0,0,0,.45); }
-.about2__script--l { left: 3%; top: 52%; transform: rotate(-6deg); }
-.about2__script--r { right: 5%; top: 12%; transform: rotate(5deg); }
+.about2__script { position: absolute; z-index: 4; margin: 0; font-family: var(--hand); font-weight: 600; color: var(--sand); line-height: .95;
+  font-size: clamp(2rem, 3.6vw, 3.6rem); max-width: 22%; text-shadow: 0 3px 10px rgba(0,0,0,.45); }
+.about2__script--l { left: 4%; top: 58%; transform: rotate(-6deg); }
+.about2__script--r { right: 4%; top: 6%; transform: rotate(5deg); text-align: right; }
 .about2__side { position: absolute; z-index: 1; width: clamp(120px, 14vw, 190px); aspect-ratio: 3 / 4; object-fit: cover; border: 6px solid #fff8ee; box-shadow: 0 12px 24px rgba(0,0,0,.35); }
 .about2__side--a { left: 6%; top: 4%; transform: rotate(-9deg); }
 .about2__side--b { right: 7%; bottom: 2%; transform: rotate(7deg); }
@@ -196,7 +196,7 @@ section[data-section="intro"] { padding-top: 0; }
 .link-btn:hover { background: var(--sky); transform: translateY(-2px); }
 
 /* ===== Education timeline ===== */
-.timeline { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.timeline { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .timeline__item { background: var(--white); border: 1px solid #ddd; border-left: 6px solid var(--sky); border-radius: var(--radius); padding: 24px; }
 .timeline__years { margin: 0 0 6px; font-weight: 700; color: #1d5fa8; text-transform: uppercase; font-size: .8rem; letter-spacing: .1em; }
 
@@ -263,13 +263,15 @@ section[data-section="intro"] { padding-top: 0; }
 .contact__photos img:first-child { left: 3%; top: 4%; transform: rotate(-5deg); z-index: 2; }
 .contact__photos img:last-child { right: 3%; top: 2%; transform: rotate(4deg); }
 
-/* ===== Privacy & footer ===== */
-.privacy { padding-block: 40px; background: var(--paper); }
-.privacy h2 { font-family: var(--serif); font-size: 1.8rem; }
-.privacy p { max-width: 760px; margin: 0; color: var(--muted); }
-.site-footer { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; padding: 14px 24px; background: #2b1d14; color: #fff; font-size: .85rem; }
+/* ===== Footer with the short privacy line ===== */
+.site-footer { padding: 18px 24px; background: #2b1d14; color: #f3e3c9; font-size: .85rem; }
+.site-footer p { margin: 0; max-width: var(--max); margin-inline: auto; }
+.footer__privacy { opacity: .8; margin-bottom: 6px !important; }
+.footer__line { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .site-footer a { text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
+.contact__mail { margin-top: 18px; font-weight: 600; }
+.contact__mail a { text-underline-offset: 4px; }
 
 /* ===== Reveal on scroll (only when JS runs) ===== */
 .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s ease, transform .8s ease; }
@@ -277,6 +279,7 @@ section[data-section="intro"] { padding-top: 0; }
 
 /* ===== Responsive ===== */
 @media (max-width: 900px) {
+  .timeline { grid-template-columns: 1fr 1fr; }
   .subjects, .awards, .cards, .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
@@ -291,7 +294,7 @@ section[data-section="intro"] { padding-top: 0; }
   .about2__stage { height: 420px; }
   .about2__side { display: none; }
   .about2__photo { max-width: 78%; height: 340px; }
-  .about2__script { font-size: 2.2rem; }
+  .about2__script { font-size: 1.9rem; max-width: 40%; }
   .about2__script--l { left: 2%; top: 62%; }
   .about2__script--r { right: 2%; top: 6%; }
   /* collage on phones: fewer, smaller notes around the sticker */

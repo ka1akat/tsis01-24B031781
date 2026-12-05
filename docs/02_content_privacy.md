@@ -8,13 +8,13 @@ Text content (author and owner: Karakat Zhaslan; written with help from Claude a
 - Navigation labels, button labels, menu and language-group labels (`nav.*`, `menu`, `langs`, `skip`).
 - Hero: name, two short tags (`hero.*`).
 - About me paragraph (`about.*`).
-- Education: KBTU and Lyceum "Zhibek Zholy", Shu (`edu.*`).
+- Education: KBTU, Lyceum "Zhibek Zholy", Shu, and the Informatics and Mathematics track at Juz40 (`edu.*`).
 - Subjects: six subjects with short descriptions (`subj.*`).
 - Activities: three achievements, six hobbies (`act.*`).
 - USA journal: title, short text, six photo descriptions (`journal.*`).
 - Projects: three projects (`proj.*`).
 - Plans: three goals (`plans.*`).
-- Contact text and privacy statement (`contact.*`, `privacy.*`).
+- Contact text with email, and a one-line privacy statement in the footer (`contact.*`, `privacy.*`).
 - Page metadata: title and meta description (`meta.*`).
 
 Images (all photos show me; I am the owner of the personal photos):
@@ -37,12 +37,11 @@ Public (shown on the site):
 - Completed subjects and the N-Factorial course, without grades.
 - Achievements at Juz40 and the two certificates (signatures hidden).
 - Hobbies, career and study plans.
-- Professional links: LinkedIn and GitHub.
+- Professional links: LinkedIn and GitHub, and my email address (karakatzaslan@gmail.com) - I decided to publish it so recruiters can write to me directly.
 - Personal photos listed above.
 
 Private (exists, but not published):
 - Student ID - used only in the repository name and in the submission form, because the course requires it. It is not shown on the website.
-- Email address - not shown on the site to avoid spam; contact goes through LinkedIn.
 - Names of my employers and the exact town where I worked in the USA.
 
 Omitted (never published anywhere):
@@ -62,7 +61,7 @@ Omitted (never published anywhere):
 
 ## Risk assessment: oversharing, copyright, false claims, bias, account security
 
-Oversharing. A personal site can reveal more than intended, for example the location from photo metadata (EXIF). Measures: every image was re-saved as a new JPEG without EXIF, the classification above was done before publishing, there is no phone number, address or email, and the private photos are simply not uploaded (the site has no login, so nothing private may be stored on it).
+Oversharing. A personal site can reveal more than intended, for example the location from photo metadata (EXIF). Measures: every image was re-saved as a new JPEG without EXIF, the classification above was done before publishing, there is no phone number or address, and the private photos are simply not uploaded (the site has no login, so nothing private may be stored on it).
 
 Copyright. Third-party photos, logos and fonts can be protected. Measures: only my own photos are used; fonts are under the SIL Open Font License; the visual reference was used only as inspiration (layout ideas) and none of its images were copied; brand names are text, not logos. Every reused item is listed in LICENSES.md.
 
@@ -74,4 +73,4 @@ Account security. The site is connected to my GitHub, InfinityFree and Claude ac
 
 ## Contact method
 
-Visitors contact me through LinkedIn (messages) or GitHub. These platforms let me reply without exposing my email address or phone number, and I can block unwanted contacts. There is no contact form, so the site does not collect or store any visitor data.
+Visitors contact me by email, through LinkedIn messages or on GitHub. The email is a separate Gmail address that I use for study and job search, not a private or family address, and Gmail filters spam; the phone number is not published. There is no contact form, so the site does not collect or store any visitor data. Risk accepted: a published email can receive spam; if that becomes a problem I can replace it with a LinkedIn-only contact.

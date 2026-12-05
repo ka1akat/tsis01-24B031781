@@ -74,7 +74,7 @@
       <div class="about2">
         <!-- big running line above the photo; decorative, the real heading is the h2 below -->
         <div class="marquee marquee--big" aria-hidden="true">
-          <div class="marquee__track"><span class="marquee__item">Hi, I'm Karakat</span><span class="marquee__item">Сәлем, мен Қарақатпын</span><span class="marquee__item">Привет, я Каракат</span><span class="marquee__item">Hi, I'm Karakat</span><span class="marquee__item">Сәлем, мен Қарақатпын</span><span class="marquee__item">Привет, я Каракат</span></div>
+          <div class="marquee__track"><span class="marquee__item" data-i18n="about.marq">Karakat Zhaslan</span><span class="marquee__item" data-i18n="hero.n1">Future DevOps engineer</span><span class="marquee__item" data-i18n="hero.n2">3rd-year CS student @ KBTU</span><span class="marquee__item" data-i18n="about.marq">Karakat Zhaslan</span><span class="marquee__item" data-i18n="hero.n1">Future DevOps engineer</span><span class="marquee__item" data-i18n="hero.n2">3rd-year CS student @ KBTU</span></div>
         </div>
 
         <div class="about2__stage container">
@@ -114,6 +114,11 @@
           <p class="timeline__years" data-i18n="edu.school.years">Graduated in 2024</p>
           <h3 data-i18n="edu.school.name">Lyceum "Zhibek Zholy", Shu</h3>
           <p data-i18n="edu.school.text">Here I finished my secondary education before entering KBTU in 2024.</p>
+        </article>
+        <article class="timeline__item">
+          <p class="timeline__years" data-i18n="edu.juz.years">Courses</p>
+          <h3 data-i18n="edu.juz.name">Juz40 online education centre</h3>
+          <p data-i18n="edu.juz.text">I studied at Juz40 in the Informatics and Mathematics track.</p>
         </article>
       </div>
     </section>
@@ -256,6 +261,7 @@
             <a class="link-btn" href="https://www.linkedin.com/in/karakat-zhaslan-9a6309386" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a class="link-btn" href="https://github.com/ka1akat" target="_blank" rel="noopener noreferrer">GitHub</a>
           </div>
+          <p class="contact__mail"><span data-i18n="contact.mail">Email:</span> <a href="mailto:karakatzaslan@gmail.com">karakatzaslan@gmail.com</a></p>
         </div>
         <div class="contact__photos">
           <img src="assets/img/usa-1.jpg" width="720" height="1152" loading="lazy" alt="Karakat waving on a street in New York" data-i18n-alt="journal.alt1">
@@ -264,19 +270,11 @@
       </div>
     </section>
 
-    <!-- PRIVACY -->
-    <section data-section="privacy" id="privacy" class="privacy">
-      <div class="container">
-        <h2 data-i18n="privacy.title">Privacy</h2>
-        <p data-i18n="privacy.text">This website uses no cookies, analytics or forms and collects no personal data. Your language choice is saved only in your own browser (localStorage). I do not publish my phone number, address, grades or documents; signatures on certificates are hidden.</p>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
-    <span>&copy; <span id="year">2026</span> Karakat Zhaslan</span>
-    <a href="#privacy" data-i18n="privacy.title">Privacy</a>
-    <a href="#about" data-i18n="footer.top">Back to top</a>
+    <p class="footer__privacy" data-section="privacy" id="privacy"><strong data-i18n="privacy.title">Privacy</strong>: <span data-i18n="privacy.text">This site uses no cookies, analytics or forms; your language choice is saved only in your browser.</span></p>
+    <p class="footer__line"><span>&copy; <span id="year">2026</span> Karakat Zhaslan</span> <a href="#about" data-i18n="footer.top">Back to top</a></p>
   </footer>
 
   <script src="js/i18n.js"></script>
