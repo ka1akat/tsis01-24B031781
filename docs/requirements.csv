@@ -1,1 +1,35 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch between Kazakh Russian and English on every main page,high,1
+FR-02,FR,,Home page shows a short introduction with name photo and role,high,1
+FR-03,FR,,Education section shows KBTU the Computer Science major and the previous school (Lyceum Zhibek Zholy Shu 2024),high,1
+FR-04,FR,,Subjects section lists completed subjects and the N-Factorial Data Analytics course with short accurate descriptions,high,1
+FR-05,FR,,Activities section shows hobbies achievements and extracurricular activities including the Juz40 award,medium,1
+FR-06,FR,,Projects section shows projects with links only to public repositories,medium,1
+FR-07,FR,,Plans section describes future study and career plans,medium,2
+FR-08,FR,,Contact section gives professional links (LinkedIn GitHub) and a short privacy statement,high,1
+FR-09,FR,,The site remembers the language the visitor selected on the next visit,low,2
+FR-10,FR,,On small screens navigation is available through a menu button,medium,2
+NFR-01,NFR,,Responsiveness: layout works from 375 px to 1920 px wide with no horizontal scrolling,high,1
+NFR-02,NFR,,Usability: every section is reachable from the navigation in one click and the active language is visible,medium,2
+NFR-03,NFR,,Accessibility: every image has alt text; text contrast is at least 4.5:1; all controls work with the keyboard,high,2
+NFR-04,NFR,,Privacy: no phone number home address grades or documents are published,high,1
+NFR-05,NFR,,Security: the site and every asset load over HTTPS; the repository contains no secrets,high,1
+NFR-06,NFR,,Performance: total page weight under 1.5 MB and images compressed,medium,2
+NFR-07,NFR,,Maintainability: all texts for the three languages are kept in one translations file separate from HTML and CSS,medium,1
+US-01,US,FR-01,As a Kazakh-speaking visitor I want to read the site in Kazakh so that I understand it fully,high,1
+AC-01,AC,US-01,"Given any main page, When I click KK, Then all visible text is in Kazakh and html lang is kk",high,1
+AC-02,AC,US-01,"Given the site in Kazakh, When I click RU or EN, Then all text changes to that language and html lang changes to ru or en",high,1
+US-02,US,FR-03,As a recruiter I want to see where Karakat studies and studied so that I can check her background,high,1
+AC-03,AC,US-02,"Given the home page, When I open the Education section, Then I see KBTU, the major and the previous school",high,1
+US-03,US,FR-04,As a teacher I want to see completed subjects so that I know which skills she has practised,high,1
+AC-04,AC,US-03,"Given the Subjects section, When it loads, Then each subject has a name and a short description",high,1
+US-04,US,FR-06,As a recruiter I want to open her projects so that I can look at real code,medium,1
+AC-05,AC,US-04,"Given the Projects section, When I click a project link, Then a public HTTPS page opens in a new tab",medium,1
+US-05,US,FR-08,As a visitor I want to contact Karakat without seeing her private data so that I can reach her safely,high,1
+AC-06,AC,US-05,"Given the Contact section, When I look at it, Then I see LinkedIn and GitHub links and a privacy statement but no phone number or address",high,1
+US-06,US,NFR-01,As a mobile user I want the site to fit my phone so that I can read it without zooming,high,2
+AC-07,AC,US-06,"Given a 375 px wide screen, When I scroll the page, Then there is no horizontal scrolling and the menu button opens the navigation",high,2
+US-07,US,FR-09,As a returning visitor I want the site to remember my language so that I do not choose it again,low,2
+AC-08,AC,US-07,"Given I selected RU, When I reload the page, Then the page opens in Russian",low,2
+US-08,US,FR-07,As a recruiter I want to know her career plans so that I can see if she fits an internship,medium,2
+AC-09,AC,US-08,"Given the Plans section, When I read it, Then I see the DevOps career goal and the plan for a master's degree",medium,2
