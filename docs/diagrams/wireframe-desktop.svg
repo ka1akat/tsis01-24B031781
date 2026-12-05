@@ -29,7 +29,7 @@
 <text x="68" y="893">hobby pills</text>
 <rect x="0" y="1020" width="900" height="170" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
 <text x="8" y="1038">USA JOURNAL (dark band): 3D stack of photo cards, centre card in front</text>
-<text x="8" y="1053">[<-] [->] buttons, auto-play, swipe</text>
+<text x="8" y="1053">[&lt;-] [-&gt;] buttons, auto-play, swipe</text>
 <rect x="0" y="1210" width="900" height="150" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
 <text x="8" y="1228">PROJECTS (blue band): 3 cards = picture, title, line, text, link</text>
 <rect x="60" y="1380" width="780" height="90" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>

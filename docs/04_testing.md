@@ -56,6 +56,7 @@ All defects below were really found during development; each was fixed and re-te
 - D-09 html-validate: redundant `role="list"` on two `<ul>` elements. Found by T-18 (first run FAIL). Fix in commit 7b69dcd; re-run PASS.
 - D-10 axe-core: `aria-allowed-role` (minor) on six subject cards. Fixed during the agentic review (R-05, commit 877b90f); axe-core now reports 0 violations.
 - D-11 The camera-style photo viewer cropped portrait photos so much that I was not visible (found by me). Reverted to the 3D stack (commit 313ecbf).
+- D-13 The desktop wireframe SVG was not valid XML: the text "[<-] [->]" contains a raw "<", so the file did not open on GitHub or in the report. Found when building the PDF report (broken image). Fix: the characters are escaped (`&lt;`, `&gt;`); the file now parses as XML.
 - D-12 Wrong facts in AI-generated text: major written as Computer Science instead of Information Systems, too much focus on DevOps, a hobby I did not want listed. Found by me when reading the preview; corrected in all three languages.
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
