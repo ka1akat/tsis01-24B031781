@@ -35,7 +35,7 @@ const I18N = {
     "about.marq": "Karakat Zhaslan",
     "about.pill": "About me",
     "about.title": "Hi, I'm Karakat!",
-    "about.text": "I am a third-year Computer Science student at Kazakh-British Technical University in Almaty. I like to understand how systems work from the inside: how code is built, tested, delivered and kept running. Right now I am learning DevOps - Docker, CI/CD, Ansible and Terraform - and I add every practice task to my GitHub portfolio. I finished school in Shu, I play the dombyra and I love Kazakh culture.",
+    "about.text": "I am a third-year Computer Science student at Kazakh-British Technical University in Almaty. I like to understand how systems work from the inside: how code is built, tested, delivered and kept running. Right now I am learning DevOps - Docker, CI/CD, Ansible and Terraform - and I add every practice task to my GitHub portfolio. I finished school in Shu and I play the dombyra. Besides studying, I worked at the Juz40 online education centre, where I started as a curator and was promoted to manager.",
     "about.alt": "Karakat smiling with a big bouquet of pink roses",
 
     "edu.pill": "Education",
@@ -156,7 +156,7 @@ const I18N = {
     "about.marq": "Каракат Жаслан",
     "about.pill": "Обо мне",
     "about.title": "Привет, я Каракат!",
-    "about.text": "Я студентка третьего курса Computer Science в Казахстанско-Британском техническом университете в Алматы. Мне интересно понимать, как системы устроены изнутри: как код собирается, тестируется, доставляется и продолжает работать. Сейчас я изучаю DevOps - Docker, CI/CD, Ansible и Terraform - и добавляю каждую практическую задачу в своё портфолио на GitHub. Школу я окончила в городе Шу, играю на домбре и люблю казахскую культуру.",
+    "about.text": "Я студентка третьего курса Computer Science в Казахстанско-Британском техническом университете в Алматы. Мне интересно понимать, как системы устроены изнутри: как код собирается, тестируется, доставляется и продолжает работать. Сейчас я изучаю DevOps - Docker, CI/CD, Ansible и Terraform - и добавляю каждую практическую задачу в своё портфолио на GitHub. Школу я окончила в городе Шу, играю на домбре. Помимо учёбы я работала в онлайн-образовательном центре Juz40: начала куратором и получила повышение до менеджера.",
     "about.alt": "Каракат улыбается с большим букетом розовых роз",
 
     "edu.pill": "Образование",
@@ -277,7 +277,7 @@ const I18N = {
     "about.marq": "Қарақат Жаслан",
     "about.pill": "Мен туралы",
     "about.title": "Сәлем, мен Қарақатпын!",
-    "about.text": "Мен Алматыдағы Қазақстан-Британ техникалық университетінде Computer Science мамандығы бойынша үшінші курста оқимын. Жүйелердің ішкі құрылымын түсіну маған қызық: код қалай жиналады, тексеріледі, жеткізіледі және үздіксіз жұмыс істейді. Қазір DevOps үйреніп жүрмін - Docker, CI/CD, Ansible және Terraform - әр практикалық тапсырманы GitHub портфолиома қосып отырамын. Мектепті Шу қаласында бітірдім, домбыра тартамын және қазақ мәдениетін жақсы көремін.",
+    "about.text": "Мен Алматыдағы Қазақстан-Британ техникалық университетінде Computer Science мамандығы бойынша үшінші курста оқимын. Жүйелердің ішкі құрылымын түсіну маған қызық: код қалай жиналады, тексеріледі, жеткізіледі және үздіксіз жұмыс істейді. Қазір DevOps үйреніп жүрмін - Docker, CI/CD, Ansible және Terraform - әр практикалық тапсырманы GitHub портфолиома қосып отырамын. Мектепті Шу қаласында бітірдім, домбыра тартамын. Оқумен қатар Juz40 онлайн білім беру орталығында жұмыс істедім: куратор болып бастап, менеджер қызметіне көтерілдім.",
     "about.alt": "Үлкен қызғылт раушан гүл шоғымен күліп отырған Қарақат",
 
     "edu.pill": "Білім",
