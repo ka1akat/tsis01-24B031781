@@ -1,0 +1,9 @@
+{
+  "name": "tsis01-site-tests",
+  "private": true,
+  "description": "Tools used by tests/site_check.py (HTML validation and accessibility).",
+  "devDependencies": {
+    "axe-core": "4.10.3",
+    "html-validate": "9.4.1"
+  }
+}

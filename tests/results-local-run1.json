@@ -1,0 +1,211 @@
+[
+  {
+    "test_id": "T-01",
+    "ac_id": "AC-01",
+    "category": "language",
+    "steps": "Open home and click KK",
+    "expected": "All text in Kazakh and html lang=kk",
+    "actual": "html lang=kk; 416 Kazakh-specific letters on the page; about title 'Сәлем, мен Қарақатпын!'",
+    "result": "PASS",
+    "evidence": "docs/evidence/t01-kk-local.png",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-02",
+    "ac_id": "AC-02",
+    "category": "language",
+    "steps": "From KK click RU, then EN",
+    "expected": "Text, title and html lang change each time",
+    "actual": "RU: lang=ru, title='Каракат Жаслан - студентка КБТУ, «Информационные системы»', nav 'КОНТАКТЫ'; EN: lang=en, title='Karakat Zhaslan - Information Systems student at KBTU', nav 'CONTACT'",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-03",
+    "ac_id": "AC-03",
+    "category": "content",
+    "steps": "Click Education in the menu and read the cards",
+    "expected": "KBTU, the major and previous school are shown",
+    "actual": "all present",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-04",
+    "ac_id": "AC-04",
+    "category": "content",
+    "steps": "Open Subjects, check every card, click the first card",
+    "expected": "Each subject has a name and a description; a click flips the card",
+    "actual": "6 cards, all with name and text: True; flipped after click: True",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-05",
+    "ac_id": "AC-05",
+    "category": "links",
+    "steps": "Check every link in Projects",
+    "expected": "Public HTTPS pages that open in a new tab",
+    "actual": "https://github.com/ka1akat/Web_Project; https://github.com/ka1akat/devops-automation-scripts",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-06",
+    "ac_id": "AC-06",
+    "category": "privacy",
+    "steps": "Read Contact and the footer",
+    "expected": "LinkedIn, GitHub, email and a privacy statement; no phone or address",
+    "actual": "links present; phone numbers found: 0; privacy block present",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-07",
+    "ac_id": "AC-07",
+    "category": "responsive",
+    "steps": "Open the site at 375 px in kk/ru/en, tap the menu button",
+    "expected": "No horizontal scrolling; menu opens",
+    "actual": "horizontal scroll kk/ru/en: [False, False, False]; menu opened: True",
+    "result": "PASS",
+    "evidence": "docs/evidence/t07-mobile-menu-local.png",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-08",
+    "ac_id": "AC-08",
+    "category": "storage",
+    "steps": "Select RU and reload the page",
+    "expected": "Page opens in Russian",
+    "actual": "html lang after reload: ru",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-09",
+    "ac_id": "AC-09",
+    "category": "content",
+    "steps": "Read Future plans",
+    "expected": "Career and study plans are visible",
+    "actual": "FUTURE PLANS Where I am going Complete my internships  Successfully finish the IGM Elevate Internship Program'26 (IGM Ad...",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-10",
+    "ac_id": "",
+    "category": "checker markers",
+    "steps": "Look for data-testid, data-section, charset, viewport and title",
+    "expected": "All required markers exist",
+    "actual": "testids ['menu', 'lang-kk', 'lang-ru', 'lang-en']; sections ['intro', 'education', 'subjects', 'activities', 'projects', 'plans', 'contact', 'privacy']; charset=True viewport=True",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-11",
+    "ac_id": "",
+    "category": "accessibility",
+    "steps": "Check alt of every image in kk/ru/en",
+    "expected": "Every image has alt text",
+    "actual": "all images have alt text",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-12",
+    "ac_id": "",
+    "category": "accessibility",
+    "steps": "Run axe-core 4.10.3 on the page",
+    "expected": "No serious or critical violations",
+    "actual": "violations: [['aria-allowed-role', 'minor', 6]]",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-13",
+    "ac_id": "",
+    "category": "links",
+    "steps": "Load the page and record every request; list http:// links",
+    "expected": "No 404 or broken assets, no http:// assets or links",
+    "actual": "failed requests: none; insecure requests: none; http links: none",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-14",
+    "ac_id": "",
+    "category": "accessibility",
+    "steps": "Press Tab 12 times from the top",
+    "expected": "Skip link, menu links and language buttons get focus",
+    "actual": "Skip to content > About > Education > Subjects > Activities > Projects > Contact > lang-kk > lang-ru > lang-en > LinkedIn > GitHub",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-15",
+    "ac_id": "",
+    "category": "error handling",
+    "steps": "Load the page and switch all languages, watch for script errors",
+    "expected": "No JavaScript errors",
+    "actual": "errors: none",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-16",
+    "ac_id": "",
+    "category": "error handling",
+    "steps": "Block localStorage, open the page, click RU",
+    "expected": "Site still works, no errors",
+    "actual": "html lang=ru; errors: none",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-17",
+    "ac_id": "",
+    "category": "accessibility",
+    "steps": "Open with prefers-reduced-motion: reduce",
+    "expected": "Decorative animations are off",
+    "actual": "star animation-name: none",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-18",
+    "ac_id": "",
+    "category": "code quality",
+    "steps": "Run html-validate 9.4.1 on src/index.html",
+    "expected": "No HTML errors",
+    "actual": "2 errors: /home/claude/tsis01-24B031781/src/index.html:66:21: error [no-redundant-role] Redundant role \"list\" on <ul> | /home/claude/tsis01-24B031781/src/index.html:234:35: error [no-redundant-role] Redundant role \"list\" on <ul>",
+    "result": "FAIL",
+    "evidence": "",
+    "date": "2026-12-06"
+  },
+  {
+    "test_id": "T-19",
+    "ac_id": "",
+    "category": "security",
+    "steps": "Search the full git history for passwords, tokens and keys",
+    "expected": "Nothing found",
+    "actual": "no matches",
+    "result": "PASS",
+    "evidence": "",
+    "date": "2026-12-06"
+  }
+]
