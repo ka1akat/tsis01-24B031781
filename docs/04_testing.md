@@ -67,4 +67,4 @@ All defects below were really found during development; each was fixed and re-te
 - Authentication: none (`has_auth: false`), so there is no login page and no private content on the site.
 - Graceful failure: if JavaScript is off, the page still shows the English text and all sections (texts are written into the HTML too); if `localStorage` is blocked, the site works and simply does not remember the language (T-16); if a font fails, system fonts are used (`font-display: swap` and fallbacks).
 - Backup: the full source is in the public GitHub repository (every change committed), with a release tag `v1.0`; the hosted copy can be re-uploaded from `src/` at any time.
-- Performance (NFR-06): total size of `src/` is about 1.3 MB; images are compressed JPEG/WebP and loaded lazily below the first screen.
+- Performance (NFR-06): measured in Chrome, the first screen downloads about 600 KB (16 files) and the whole page after scrolling to the end about 1.35 MB (23 files), under the 1.5 MB limit; images are compressed JPEG/WebP and loaded lazily below the first screen, and the browser downloads only the font subsets it needs.
