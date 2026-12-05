@@ -86,7 +86,7 @@ section { padding-block: 72px; }
 section[data-section="intro"] { padding-top: 0; }
 .about { display: grid; grid-template-columns: minmax(0, 320px) 1fr; gap: 48px; align-items: center; margin-top: 72px; }
 .about__photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border: 1px solid var(--ink); }
-.about__body p { text-align: justify; hyphens: auto; }
+.about__body p { max-width: 62ch; }
 .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
 .link-btn { display: inline-block; padding: 8px 20px; border: 1.5px solid var(--ink); border-radius: 999px; text-decoration: none; font-weight: 600; background: var(--white); transition: background .2s, transform .2s; }
 .link-btn:hover { background: var(--sky); transform: translateY(-2px); }
