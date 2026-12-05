@@ -82,7 +82,6 @@ const I18N = {
     "act.h2": "Drawing and painting",
     "act.h3": "Reading books",
     "act.h4": "Making short videos and content",
-    "act.h5": "Kazakh language and culture",
     "act.h6": "Learning Chinese",
 
     "journal.pill": "Work and Travel USA",
@@ -99,8 +98,8 @@ const I18N = {
 
     "proj.pill": "Projects",
     "proj.title": "what I have built",
-    "proj.p1.name": "Smart Campus Room Checker",
-    "proj.p1.text": "A web app that shows which university rooms are free. Made for the Software Engineering course with Bolt.new and covered by Python tests.",
+    "proj.p1.name": "Web_Project - personal finance app",
+    "proj.p1.text": "A team project for the KBTU Web Development course: a full-stack app to track daily expenses and budgets, with a dashboard and spending charts. Built with Angular and Django.",
     "proj.p2.name": "DevOps automation scripts",
     "proj.p2.text": "My public practice repository: Bash scripts, Docker, CI/CD pipelines and infrastructure tasks from the DevOps course.",
     "proj.p3.name": "Online shop - team project",
@@ -110,16 +109,16 @@ const I18N = {
 
     "plans.pill": "Future plans",
     "plans.title": "Where I am going",
-    "plans.1.title": "Become a DevOps engineer",
-    "plans.1.text": "Do an internship and then work at a strong IT company, building reliable pipelines and infrastructure.",
+    "plans.1.title": "Complete my internships",
+    "plans.1.text": "Successfully finish the IGM Elevate Internship Program'26 (IGM Advisers Group) and the a1qa training in AI-powered quality engineering.",
     "plans.2.title": "Master's degree in China",
     "plans.2.text": "Continue my studies with a master's degree in China. I have already started learning Chinese.",
-    "plans.3.title": "Keep learning in public",
-    "plans.3.text": "Add every new DevOps practice to my GitHub, so my progress is easy to see.",
+    "plans.3.title": "Grow in IT",
+    "plans.3.text": "Keep learning in every internship and project, and later work at a strong IT company.",
 
     "contact.pill": "Contact",
     "contact.title": "Get in touch",
-    "contact.text": "I am open to internship offers in DevOps and backend development. Write to me by email or on LinkedIn.",
+    "contact.text": "I am open to internship offers where I can learn and grow. Write to me by email or on LinkedIn.",
 
     "contact.mail": "Email:",
     "privacy.title": "Privacy",
@@ -204,7 +203,6 @@ const I18N = {
     "act.h2": "Рисование",
     "act.h3": "Чтение книг",
     "act.h4": "Создание коротких видео и контента",
-    "act.h5": "Казахский язык и культура",
     "act.h6": "Изучаю китайский язык",
 
     "journal.pill": "Work and Travel USA",
@@ -221,8 +219,8 @@ const I18N = {
 
     "proj.pill": "Проекты",
     "proj.title": "что я создала",
-    "proj.p1.name": "Smart Campus Room Checker",
-    "proj.p1.text": "Веб-приложение, которое показывает свободные аудитории университета. Сделано для курса Software Engineering на Bolt.new и покрыто тестами на Python.",
+    "proj.p1.name": "Web_Project - приложение для личных финансов",
+    "proj.p1.text": "Командный проект по курсу Web Development в КБТУ: full-stack приложение для учёта ежедневных расходов и бюджета, с дашбордом и графиками трат. Сделано на Angular и Django.",
     "proj.p2.name": "DevOps automation scripts",
     "proj.p2.text": "Мой публичный репозиторий с практикой: Bash-скрипты, Docker, CI/CD-пайплайны и задания по инфраструктуре из курса DevOps.",
     "proj.p3.name": "Интернет-магазин - командный проект",
@@ -232,16 +230,16 @@ const I18N = {
 
     "plans.pill": "Планы",
     "plans.title": "Куда я иду",
-    "plans.1.title": "Стать DevOps-инженером",
-    "plans.1.text": "Пройти стажировку, а затем работать в сильной IT-компании, создавая надёжные пайплайны и инфраструктуру.",
+    "plans.1.title": "Завершить стажировки",
+    "plans.1.text": "Успешно пройти IGM Elevate Internship Program'26 (IGM Advisers Group) и обучение a1qa по AI-powered quality engineering.",
     "plans.2.title": "Магистратура в Китае",
     "plans.2.text": "Продолжить учёбу в магистратуре в Китае. Я уже начала изучать китайский язык.",
-    "plans.3.title": "Учиться открыто",
-    "plans.3.text": "Добавлять каждую новую практику по DevOps на GitHub, чтобы мой прогресс было легко увидеть.",
+    "plans.3.title": "Расти в IT",
+    "plans.3.text": "Учиться на каждой стажировке и в каждом проекте, а потом работать в сильной IT-компании.",
 
     "contact.pill": "Контакты",
     "contact.title": "Связаться со мной",
-    "contact.text": "Я открыта к предложениям стажировки в DevOps и backend-разработке. Пишите мне на почту или в LinkedIn.",
+    "contact.text": "Я открыта к предложениям стажировки, где смогу учиться и расти. Пишите мне на почту или в LinkedIn.",
 
     "contact.mail": "Почта:",
     "privacy.title": "Конфиденциальность",
@@ -326,7 +324,6 @@ const I18N = {
     "act.h2": "Сурет салу",
     "act.h3": "Кітап оқу",
     "act.h4": "Қысқа видео мен контент жасау",
-    "act.h5": "Қазақ тілі мен мәдениеті",
     "act.h6": "Қытай тілін үйреніп жүрмін",
 
     "journal.pill": "Work and Travel USA",
@@ -343,8 +340,8 @@ const I18N = {
 
     "proj.pill": "Жобалар",
     "proj.title": "не жасадым",
-    "proj.p1.name": "Smart Campus Room Checker",
-    "proj.p1.text": "Университеттің бос аудиторияларын көрсететін веб-қосымша. Software Engineering курсы үшін Bolt.new арқылы жасалған, Python тесттерімен тексерілген.",
+    "proj.p1.name": "Web_Project - жеке қаржы қосымшасы",
+    "proj.p1.text": "ҚБТУ-дағы Web Development курсының командалық жобасы: күнделікті шығындар мен бюджетті есепке алатын full-stack қосымша, дашборды және шығын графиктері бар. Angular және Django арқылы жасалған.",
     "proj.p2.name": "DevOps automation scripts",
     "proj.p2.text": "Практикаға арналған ашық репозиторийім: Bash скрипттері, Docker, CI/CD пайплайндары және DevOps курсындағы инфрақұрылым тапсырмалары.",
     "proj.p3.name": "Интернет-дүкен - командалық жоба",
@@ -354,16 +351,16 @@ const I18N = {
 
     "plans.pill": "Жоспарлар",
     "plans.title": "Алдағы мақсаттарым",
-    "plans.1.title": "DevOps-инженер болу",
-    "plans.1.text": "Тағылымдамадан өтіп, кейін мықты IT-компанияда сенімді пайплайндар мен инфрақұрылым жасау.",
+    "plans.1.title": "Тағылымдамаларымды аяқтау",
+    "plans.1.text": "IGM Elevate Internship Program'26 (IGM Advisers Group) және a1qa-ның AI-powered quality engineering оқуын сәтті аяқтау.",
     "plans.2.title": "Қытайда магистратура",
     "plans.2.text": "Оқуымды Қытайда магистратурада жалғастыру. Қытай тілін үйрене бастадым.",
-    "plans.3.title": "Ашық түрде үйрену",
-    "plans.3.text": "DevOps бойынша әр жаңа практиканы GitHub-қа қосып отыру, сонда менің ілгерілеуім анық көрінеді.",
+    "plans.3.title": "IT саласында өсу",
+    "plans.3.text": "Әр тағылымдама мен жобада үйрене беру, кейін мықты IT-компанияда жұмыс істеу.",
 
     "contact.pill": "Байланыс",
     "contact.title": "Хабарласыңыз",
-    "contact.text": "DevOps және backend-әзірлеу бағытындағы тағылымдама ұсыныстарына ашықпын. Маған поштаға немесе LinkedIn арқылы жазыңыз.",
+    "contact.text": "Үйреніп, дами алатын тағылымдама ұсыныстарына ашықпын. Маған поштаға немесе LinkedIn арқылы жазыңыз.",
 
     "contact.mail": "Пошта:",
     "privacy.title": "Құпиялылық",

@@ -12,7 +12,7 @@ Text content (author and owner: Karakat Zhaslan; written with help from Claude a
 - Subjects: six subjects with short descriptions (`subj.*`).
 - Activities: three achievements, six hobbies (`act.*`).
 - USA journal: title, short text, six photo descriptions (`journal.*`).
-- Projects: three projects (`proj.*`).
+- Projects: three projects - Web_Project (personal finance app), DevOps automation scripts, online shop team project (`proj.*`).
 - Plans: three goals (`plans.*`).
 - Contact text with email, and a one-line privacy statement in the footer (`contact.*`, `privacy.*`).
 - Page metadata: title and meta description (`meta.*`).
