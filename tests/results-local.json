@@ -126,7 +126,7 @@
     "category": "accessibility",
     "steps": "Run axe-core 4.10.3 on the page",
     "expected": "No serious or critical violations",
-    "actual": "violations: [['aria-allowed-role', 'minor', 6]]",
+    "actual": "violations: none",
     "result": "PASS",
     "evidence": "",
     "date": "2026-12-06"

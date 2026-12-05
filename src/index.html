@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Karakat Zhaslan - Information Systems student at KBTU</title>
   <meta name="description" data-i18n-content="meta.desc" content="Personal website of Karakat Zhaslan, a 3rd-year Information Systems student at KBTU.">
-  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/rubik-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/caveat-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
-  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/early.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
@@ -26,9 +27,9 @@
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
     <div class="lang-switch" role="group" data-i18n-aria="langs" aria-label="Choose language">
-      <button type="button" data-lang="kk" data-testid="lang-kk" aria-pressed="false">KK</button>
-      <button type="button" data-lang="ru" data-testid="lang-ru" aria-pressed="false">RU</button>
-      <button type="button" data-lang="en" data-testid="lang-en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="kk" data-testid="lang-kk" aria-pressed="false" lang="kk" aria-label="Қазақша">KK</button>
+      <button type="button" data-lang="ru" data-testid="lang-ru" aria-pressed="false" lang="ru" aria-label="Русский">RU</button>
+      <button type="button" data-lang="en" data-testid="lang-en" aria-pressed="true" lang="en" aria-label="English">EN</button>
     </div>
   </header>
 
@@ -42,7 +43,7 @@
         <h1 class="ransom" data-i18n="hero.first">Karakat</h1>
         <p class="note note--surname" data-i18n="hero.last">Zhaslan</p>
 
-        <img class="collage__photo" src="assets/img/karakat-sticker.webp" width="480" height="1094"
+        <img class="collage__photo" src="assets/img/karakat-sticker.webp" width="480" height="1094" fetchpriority="high"
              alt="Portrait of Karakat Zhaslan in a black dress" data-i18n-alt="hero.alt">
 
         <!-- hand-drawn doodles: all drawn for this site, decorative only -->
@@ -128,72 +129,72 @@
       <div class="container reveal">
         <h2 class="band__title" data-i18n="subj.title">subjects I have completed</h2>
         <div class="subjects">
-          <article class="flip" tabindex="0">
+          <article class="flip">
             <div class="flip__inner">
               <div class="flip__face flip__front">
                 <span class="flip__badge" aria-hidden="true">OOP</span>
                 <h3><span data-i18n="subj.oop.name">Object-Oriented Programming (Java)</span></h3>
-                <span class="flip__hint" data-i18n="subj.hint">Hover or tap to flip</span>
+                <button type="button" class="flip__hint" aria-expanded="false" data-i18n="subj.hint">Hover or tap to flip</button>
               </div>
               <div class="flip__face flip__back">
                 <p data-i18n="subj.oop.text">Classes, inheritance, interfaces and design patterns; a final team project in Java.</p>
               </div>
             </div>
           </article>
-          <article class="flip" tabindex="0">
+          <article class="flip">
             <div class="flip__inner">
               <div class="flip__face flip__front">
                 <span class="flip__badge" aria-hidden="true">WEB</span>
                 <h3><span data-i18n="subj.web.name">Web Development</span></h3>
-                <span class="flip__hint" data-i18n="subj.hint">Hover or tap to flip</span>
+                <button type="button" class="flip__hint" aria-expanded="false" data-i18n="subj.hint">Hover or tap to flip</button>
               </div>
               <div class="flip__face flip__back">
                 <p data-i18n="subj.web.text">Frontend with Angular and a REST API backend with Django and Django REST Framework.</p>
               </div>
             </div>
           </article>
-          <article class="flip" tabindex="0">
+          <article class="flip">
             <div class="flip__inner">
               <div class="flip__face flip__front">
                 <span class="flip__badge" aria-hidden="true">NET</span>
                 <h3><span data-i18n="subj.net.name">Computer Networks</span></h3>
-                <span class="flip__hint" data-i18n="subj.hint">Hover or tap to flip</span>
+                <button type="button" class="flip__hint" aria-expanded="false" data-i18n="subj.hint">Hover or tap to flip</button>
               </div>
               <div class="flip__face flip__back">
                 <p data-i18n="subj.net.text">Cisco Networking Academy course: addressing, routing, switching and lab work.</p>
               </div>
             </div>
           </article>
-          <article class="flip" tabindex="0">
+          <article class="flip">
             <div class="flip__inner">
               <div class="flip__face flip__front">
                 <span class="flip__badge" aria-hidden="true">ML</span>
                 <h3><span data-i18n="subj.ml.name">Machine Learning</span></h3>
-                <span class="flip__hint" data-i18n="subj.hint">Hover or tap to flip</span>
+                <button type="button" class="flip__hint" aria-expanded="false" data-i18n="subj.hint">Hover or tap to flip</button>
               </div>
               <div class="flip__face flip__back">
                 <p data-i18n="subj.ml.text">Python and scikit-learn: preparing data, training and evaluating models.</p>
               </div>
             </div>
           </article>
-          <article class="flip" tabindex="0">
+          <article class="flip">
             <div class="flip__inner">
               <div class="flip__face flip__front">
                 <span class="flip__badge" aria-hidden="true">DevOps</span>
                 <h3><span data-i18n="subj.devops.name">DevOps</span> <span class="pill pill--small" data-i18n="subj.now">current semester</span></h3>
-                <span class="flip__hint" data-i18n="subj.hint">Hover or tap to flip</span>
+                <button type="button" class="flip__hint" aria-expanded="false" data-i18n="subj.hint">Hover or tap to flip</button>
               </div>
               <div class="flip__face flip__back">
                 <p data-i18n="subj.devops.text">Linux, Docker, GitLab CI/CD, Ansible, Terraform, Kafka and Nomad in practice tasks.</p>
               </div>
             </div>
           </article>
-          <article class="flip" tabindex="0">
+          <article class="flip">
             <div class="flip__inner">
               <div class="flip__face flip__front">
                 <span class="flip__badge" aria-hidden="true">DATA</span>
                 <h3><span data-i18n="subj.data.name">Data Analytics - N-Factorial</span></h3>
-                <span class="flip__hint" data-i18n="subj.hint">Hover or tap to flip</span>
+                <button type="button" class="flip__hint" aria-expanded="false" data-i18n="subj.hint">Hover or tap to flip</button>
               </div>
               <div class="flip__face flip__back">
                 <p data-i18n="subj.data.text">An extra course outside the university: SQL, data analysis and visualisation.</p>

@@ -136,18 +136,14 @@
     start();
   }
 
-  /* ---------- Subject flip cards: hover on desktop, tap or Enter/Space anywhere ---------- */
+  /* ---------- Subject flip cards: hover on desktop, tap or the button anywhere ---------- */
 
   document.querySelectorAll(".flip").forEach(function (card) {
-    card.setAttribute("role", "button");
-    card.setAttribute("aria-pressed", "false");
-    function toggle() {
+    var btn = card.querySelector(".flip__hint");
+    // The whole card can be clicked; the real <button> inside gives keyboard and screen-reader access.
+    card.addEventListener("click", function () {
       var on = card.classList.toggle("is-flipped");
-      card.setAttribute("aria-pressed", on ? "true" : "false");
-    }
-    card.addEventListener("click", toggle);
-    card.addEventListener("keydown", function (e) {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
+      btn.setAttribute("aria-expanded", on ? "true" : "false");
     });
   });
 

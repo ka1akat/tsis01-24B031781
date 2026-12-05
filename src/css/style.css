@@ -234,7 +234,7 @@ section[data-section="intro"] { padding-top: 0; }
   font-family: var(--serif); font-weight: 700; font-size: 1.15rem; animation: bob 3.2s ease-in-out infinite; }
 .flip:nth-child(2n) .flip__badge { animation-delay: -1.6s; }
 .flip h3 { margin: 0 0 6px; }
-.flip__hint { font-family: var(--hand); font-size: 1.1rem; color: var(--brown); }
+.flip__hint { font-family: var(--hand); font-size: 1.1rem; color: var(--brown); background: none; border: 0; padding: 4px 8px; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 4px; }
 
 /* ===== USA journal: 3D card stack ===== */
 .journal__stage { position: relative; height: clamp(300px, 52vw, 440px); perspective: 1200px; }
@@ -282,8 +282,6 @@ section[data-section="intro"] { padding-top: 0; }
 .footer__line { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .site-footer a { text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
-.contact__mail { margin-top: 18px; font-weight: 600; }
-.contact__mail a { text-underline-offset: 4px; }
 
 /* ===== Reveal on scroll (only when JS runs) ===== */
 .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s ease, transform .8s ease; }
