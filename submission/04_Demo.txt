@@ -1,4 +1,7 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
+URL: https://SITE-URL-PENDING
+Commit: v1.0 (SHA-PENDING)
+Test credentials: not required (the site has no login)
 Known limitations:
+- Automated tests run in Chrome only; Safari and a phone were checked manually.
+- Without JavaScript only the English version is shown.
+- InfinityFree free hosting has daily traffic limits and may show a browser check page to first-time visitors.

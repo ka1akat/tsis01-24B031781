@@ -1,2 +1,5 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/ka1akat/tsis01-24B031781
+Vibe platform project: Claude (claude.ai, model Claude Opus 5.5). The full AI conversation records are in the repository folder ai/ (exchange-01.md ... exchange-07.md) and in 03_AI_Evidence.pdf; the Claude chat itself is private to my account.
+Release tag: v1.0
+Source code: src/ (website), tests/ (automated tests), docs/diagrams/ (Mermaid diagram sources, wireframes)
+License information: LICENSES.md
