@@ -1,0 +1,28 @@
+%% Use-case diagram (Mermaid flowchart notation, actors on the left)
+flowchart LR
+    visitor([Visitor / recruiter])
+    mobile([Mobile visitor])
+    owner([Site owner - Karakat])
+
+    subgraph site["Personal website (static, InfinityFree, HTTPS)"]
+        UC1((Switch language kk / ru / en))
+        UC2((Read intro and about me))
+        UC3((View education and subjects))
+        UC4((Browse achievements and USA journal))
+        UC5((Open project on GitHub))
+        UC6((Contact via LinkedIn / GitHub))
+        UC7((Read privacy statement))
+        UC8((Open navigation menu))
+        UC9((Update content in i18n.js and deploy))
+    end
+
+    visitor --> UC1
+    visitor --> UC2
+    visitor --> UC3
+    visitor --> UC4
+    visitor --> UC5
+    visitor --> UC6
+    visitor --> UC7
+    mobile --> UC8
+    mobile --> UC1
+    owner --> UC9

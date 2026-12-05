@@ -1,0 +1,22 @@
+%% Component diagram of the static site
+flowchart TB
+    subgraph hosting["InfinityFree hosting - htdocs (HTTPS)"]
+        index["index.html<br/>semantic structure,<br/>data-section / data-testid markers"]
+        css["css/style.css<br/>layout, responsive rules,<br/>@font-face"]
+        i18n["js/i18n.js<br/>I18N dictionary<br/>kk / ru / en texts"]
+        main["js/main.js<br/>LanguageSwitcher, MobileMenu,<br/>PhotoJournal, ScrollReveal"]
+        assets["assets/<br/>img (jpg), fonts (woff2), favicon.svg"]
+    end
+    browser["Visitor's browser"]
+    storage[("localStorage<br/>site-lang")]
+    ext["External links (new tab):<br/>LinkedIn, GitHub"]
+
+    browser -->|HTTPS GET| index
+    index --> css
+    index --> i18n
+    index --> main
+    css --> assets
+    index --> assets
+    main -->|reads texts| i18n
+    main -->|saves / reads language| storage
+    index -.-> ext

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="2060" viewBox="0 0 375 2060" font-family="Arial, sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="#fff"/><text x="10" y="18" font-size="14" font-weight="bold">Low-fidelity wireframe - mobile (375 px)</text><g transform="translate(0,30)">
+<rect x="0" y="0" width="375" height="36" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
+<text x="8" y="18">[menu]                 [KK][RU][EN]</text>
+<rect x="0" y="40" width="375" height="40" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
+<text x="8" y="58">(menu opens a vertical list</text>
+<text x="8" y="73">of section links under header)</text>
+<rect x="0" y="90" width="375" height="300" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
+<text x="8" y="108">HERO: photo fills screen</text>
+<text x="8" y="123">name low over the dress</text>
+<text x="8" y="138">pills centred under name</text>
+<rect x="50" y="400" width="275" height="180" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
+<text x="58" y="418">About photo (max 280 px)</text>
+<rect x="10" y="590" width="355" height="140" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
+<text x="18" y="608">About text, 1 column, links</text>
+<rect x="10" y="740" width="355" height="150" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
+<text x="18" y="758">Education cards stacked</text>
+<rect x="0" y="900" width="375" height="200" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
+<text x="8" y="918">Subjects: badges wrap,</text>
+<text x="8" y="933">cards in 1 column</text>
+<rect x="10" y="1110" width="355" height="150" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
+<text x="18" y="1128">Awards 1 column, hobby pills wrap</text>
+<rect x="0" y="1270" width="375" height="170" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
+<text x="8" y="1288">USA journal: smaller cards,</text>
+<text x="8" y="1303">side cards clipped (no h-scroll),</text>
+<text x="8" y="1318">swipe left/right</text>
+<rect x="0" y="1450" width="375" height="150" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
+<text x="8" y="1468">Projects 1 column</text>
+<rect x="10" y="1610" width="355" height="90" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
+<text x="18" y="1628">Plans 1 column</text>
+<rect x="0" y="1710" width="375" height="200" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
+<text x="8" y="1728">Contact text, photos below</text>
+<rect x="10" y="1920" width="355" height="50" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
+<text x="18" y="1938">Privacy</text>
+<rect x="0" y="1980" width="375" height="30" fill="#f2f2f2" stroke="#333" stroke-dasharray="0"/>
+<text x="8" y="1998">Footer</text>
+</g></svg>

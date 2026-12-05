@@ -1,0 +1,26 @@
+%% Sequence diagram: visitor switches language
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser
+    participant M as main.js
+    participant D as I18N dictionary (i18n.js)
+    participant S as localStorage
+
+    V->>B: Open https://site/index.html
+    B->>M: Run script after HTML is parsed
+    M->>S: getItem("site-lang")
+    alt language was saved before
+        S-->>M: "ru"
+    else first visit
+        S-->>M: null
+        M->>B: read navigator.language (e.g. "kk-KZ")
+    end
+    M->>D: I18N[lang]
+    D-->>M: texts for lang
+    M->>B: set html lang, title, every [data-i18n] text and alt / aria-label
+    V->>B: Click button data-testid="lang-en"
+    B->>M: click event
+    M->>D: I18N["en"]
+    D-->>M: English texts
+    M->>B: replace texts, html lang = "en", aria-pressed on EN
+    M->>S: setItem("site-lang", "en")
