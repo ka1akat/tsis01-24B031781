@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karakat Zhaslan - Computer Science student at KBTU</title>
+  <meta name="description" data-i18n-content="meta.desc" content="Personal website of Karakat Zhaslan, a 3rd-year Computer Science student at KBTU and a future DevOps engineer.">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <button class="menu-btn" type="button" data-testid="menu" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="menu" aria-label="Open menu">
+      <span class="menu-btn__bar"></span><span class="menu-btn__bar"></span><span class="menu-btn__bar"></span>
+    </button>
+    <nav id="site-nav" class="site-nav">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#education" data-i18n="nav.education">Education</a>
+      <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
+      <a href="#activities" data-i18n="nav.activities">Activities</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="lang-switch" role="group" data-i18n-aria="langs" aria-label="Choose language">
+      <button type="button" data-lang="kk" data-testid="lang-kk" aria-pressed="false">KK</button>
+      <button type="button" data-lang="ru" data-testid="lang-ru" aria-pressed="false">RU</button>
+      <button type="button" data-lang="en" data-testid="lang-en" aria-pressed="true">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- INTRO: hero + about me -->
+    <section data-section="intro" id="about">
+      <div class="hero">
+        <img class="hero__photo" src="assets/img/karakat-portrait.jpg" width="784" height="1328"
+             alt="Portrait of Karakat Zhaslan in a black dress on a white background" data-i18n-alt="hero.alt">
+        <div class="hero__text">
+          <h1 class="hero__name">
+            <span class="hero__first" data-i18n="hero.first">Karakat</span>
+            <span class="hero__last" data-i18n="hero.last">Zhaslan</span>
+          </h1>
+          <p class="hero__tags">
+            <span class="pill" data-i18n="hero.tag1">CS student @ KBTU</span>
+            <span class="pill" data-i18n="hero.tag2">Future DevOps engineer</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="about container reveal">
+        <img class="about__photo" src="assets/img/karakat-about.jpg" width="215" height="398" loading="lazy"
+             alt="Karakat smiling in a cafe" data-i18n-alt="about.alt">
+        <div class="about__body">
+          <span class="pill" data-i18n="about.pill">About me</span>
+          <h2 class="title" data-i18n="about.title">Hi, I'm Karakat!</h2>
+          <p data-i18n="about.text">I am a third-year Computer Science student at Kazakh-British Technical University in Almaty.</p>
+          <div class="links">
+            <a class="link-btn" href="https://www.linkedin.com/in/karakat-zhaslan-9a6309386" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="link-btn" href="https://github.com/ka1akat" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section data-section="education" id="education" class="container reveal">
+      <span class="pill" data-i18n="edu.pill">Education</span>
+      <h2 class="title" data-i18n="edu.title">Where I study</h2>
+      <div class="timeline">
+        <article class="timeline__item">
+          <p class="timeline__years" data-i18n="edu.kbtu.years">2024 - present</p>
+          <h3 data-i18n="edu.kbtu.name">Kazakh-British Technical University (KBTU), Almaty</h3>
+          <p data-i18n="edu.kbtu.text">Bachelor's programme in Computer Science, now in the 3rd year.</p>
+        </article>
+        <article class="timeline__item">
+          <p class="timeline__years" data-i18n="edu.school.years">Graduated in 2024</p>
+          <h3 data-i18n="edu.school.name">Lyceum "Zhibek Zholy", Shu</h3>
+          <p data-i18n="edu.school.text">Here I finished my secondary education before entering KBTU in 2024.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SUBJECTS: blue band with circles -->
+    <section data-section="subjects" id="subjects" class="band">
+      <div class="container reveal">
+        <h2 class="band__title" data-i18n="subj.title">subjects I have completed</h2>
+        <ul class="circles" role="list">
+          <li class="circle">OOP</li><li class="circle">WEB</li><li class="circle">NET</li>
+          <li class="circle">ML</li><li class="circle">DevOps</li><li class="circle">DATA</li>
+        </ul>
+        <div class="subjects">
+          <article class="subject"><span class="subject__tag" aria-hidden="true">OOP</span>
+            <h3 data-i18n="subj.oop.name">Object-Oriented Programming (Java)</h3><p data-i18n="subj.oop.text"></p></article>
+          <article class="subject"><span class="subject__tag" aria-hidden="true">WEB</span>
+            <h3 data-i18n="subj.web.name">Web Development</h3><p data-i18n="subj.web.text"></p></article>
+          <article class="subject"><span class="subject__tag" aria-hidden="true">NET</span>
+            <h3 data-i18n="subj.net.name">Computer Networks</h3><p data-i18n="subj.net.text"></p></article>
+          <article class="subject"><span class="subject__tag" aria-hidden="true">ML</span>
+            <h3 data-i18n="subj.ml.name">Machine Learning</h3><p data-i18n="subj.ml.text"></p></article>
+          <article class="subject"><span class="subject__tag" aria-hidden="true">DevOps</span>
+            <h3><span data-i18n="subj.devops.name">DevOps</span> <span class="pill pill--small" data-i18n="subj.now">current semester</span></h3>
+            <p data-i18n="subj.devops.text"></p></article>
+          <article class="subject"><span class="subject__tag" aria-hidden="true">DATA</span>
+            <h3 data-i18n="subj.data.name">Data Analytics - N-Factorial</h3><p data-i18n="subj.data.text"></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES: achievements, hobbies, USA journal -->
+    <section data-section="activities" id="activities">
+      <div class="container reveal">
+        <span class="pill" data-i18n="act.pill">Activities</span>
+        <h2 class="title" data-i18n="act.title">Achievements &amp; activities</h2>
+        <div class="awards">
+          <article class="award award--text">
+            <p class="award__star" aria-hidden="true">★</p>
+            <h3 data-i18n="act.a1.title">Employee of the Month - Juz40</h3>
+            <p data-i18n="act.a1.text"></p>
+          </article>
+          <article class="award">
+            <img src="assets/img/cert-juz40-curator.jpg" width="892" height="588" loading="lazy"
+                 alt="Juz40 certificate for Karakat Zhaslan, signatures hidden" data-i18n-alt="act.a2.alt">
+            <h3 data-i18n="act.a2.title">Best curator certificate - Juz40</h3>
+            <p data-i18n="act.a2.text"></p>
+          </article>
+          <article class="award">
+            <img src="assets/img/cert-genius-2025.jpg" width="1000" height="651" loading="lazy"
+                 alt="Juz40 letter of thanks GENIUS 2025 for Karakat Zhaslan, signature hidden" data-i18n-alt="act.a3.alt">
+            <h3 data-i18n="act.a3.title">Letter of thanks - GENIUS 2025</h3>
+            <p data-i18n="act.a3.text"></p>
+          </article>
+        </div>
+
+        <h3 class="subtitle" data-i18n="act.hobby.title">Outside of studies</h3>
+        <ul class="hobbies" role="list">
+          <li data-i18n="act.h1">Playing the dombyra</li>
+          <li data-i18n="act.h2">Drawing and painting</li>
+          <li data-i18n="act.h3">Reading books</li>
+          <li data-i18n="act.h4">Making short videos and content</li>
+          <li data-i18n="act.h5">Kazakh language and culture</li>
+          <li data-i18n="act.h6">Learning Chinese</li>
+        </ul>
+      </div>
+
+      <div class="journal-wrap">
+        <div class="container reveal">
+          <h2 class="band__title band__title--light" data-i18n="journal.title">my American journal</h2>
+          <p class="center"><span class="pill pill--light" data-i18n="journal.pill">Work and Travel USA</span></p>
+          <p class="journal-wrap__text" data-i18n="journal.text"></p>
+          <div class="journal">
+            <div class="journal__stage">
+              <figure class="journal__card"><img src="assets/img/usa-1.jpg" width="600" height="800" loading="lazy" alt="Photo from Karakat's summer in the USA" data-i18n-alt="journal.alt"></figure>
+              <figure class="journal__card"><img src="assets/img/usa-2.jpg" width="600" height="800" loading="lazy" alt="Photo from Karakat's summer in the USA" data-i18n-alt="journal.alt"></figure>
+              <figure class="journal__card"><img src="assets/img/usa-3.jpg" width="600" height="800" loading="lazy" alt="Photo from Karakat's summer in the USA" data-i18n-alt="journal.alt"></figure>
+              <figure class="journal__card"><img src="assets/img/usa-4.jpg" width="600" height="800" loading="lazy" alt="Photo from Karakat's summer in the USA" data-i18n-alt="journal.alt"></figure>
+              <figure class="journal__card"><img src="assets/img/usa-5.jpg" width="600" height="800" loading="lazy" alt="Photo from Karakat's summer in the USA" data-i18n-alt="journal.alt"></figure>
+              <figure class="journal__card"><img src="assets/img/usa-6.jpg" width="600" height="800" loading="lazy" alt="Photo from Karakat's summer in the USA" data-i18n-alt="journal.alt"></figure>
+            </div>
+            <div class="journal__controls">
+              <button type="button" class="round-btn journal__prev" data-i18n-aria="journal.prev" aria-label="Previous photo">&#8592;</button>
+              <button type="button" class="round-btn journal__next" data-i18n-aria="journal.next" aria-label="Next photo">&#8594;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS: cards on blue -->
+    <section data-section="projects" id="projects" class="band">
+      <div class="container reveal">
+        <h2 class="band__title" data-i18n="proj.title">what I have built</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card__art card__art--a" aria-hidden="true"><span>room&nbsp;204 → free</span></div>
+            <h3 data-i18n="proj.p1.name">Smart Campus Room Checker</h3>
+            <hr>
+            <p data-i18n="proj.p1.text"></p>
+            <a class="card__link" href="https://github.com/ka1akat/smart-campus-room-checker" target="_blank" rel="noopener noreferrer" data-i18n="proj.link">View on GitHub</a>
+          </article>
+          <article class="card">
+            <div class="card__art card__art--b" aria-hidden="true"><span>$ docker compose up</span></div>
+            <h3 data-i18n="proj.p2.name">DevOps automation scripts</h3>
+            <hr>
+            <p data-i18n="proj.p2.text"></p>
+            <a class="card__link" href="https://github.com/ka1akat/devops-automation-scripts" target="_blank" rel="noopener noreferrer" data-i18n="proj.link">View on GitHub</a>
+          </article>
+          <article class="card">
+            <div class="card__art card__art--c" aria-hidden="true"><span>cart (3)</span></div>
+            <h3 data-i18n="proj.p3.name">Online shop - team project</h3>
+            <hr>
+            <p data-i18n="proj.p3.text"></p>
+            <span class="card__note" data-i18n="proj.team">Team project</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANS -->
+    <section data-section="plans" id="plans" class="container reveal">
+      <span class="pill" data-i18n="plans.pill">Future plans</span>
+      <h2 class="title" data-i18n="plans.title">Where I am going</h2>
+      <ol class="plans">
+        <li><h3 data-i18n="plans.1.title">Become a DevOps engineer</h3><p data-i18n="plans.1.text"></p></li>
+        <li><h3 data-i18n="plans.2.title">Master's degree in China</h3><p data-i18n="plans.2.text"></p></li>
+        <li><h3 data-i18n="plans.3.title">Keep learning in public</h3><p data-i18n="plans.3.text"></p></li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section data-section="contact" id="contact" class="contact">
+      <div class="container contact__inner reveal">
+        <div class="contact__body">
+          <span class="pill pill--light" data-i18n="contact.pill">Contact</span>
+          <h2 class="title" data-i18n="contact.title">Get in touch</h2>
+          <p data-i18n="contact.text"></p>
+          <div class="links">
+            <a class="link-btn" href="https://www.linkedin.com/in/karakat-zhaslan-9a6309386" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="link-btn" href="https://github.com/ka1akat" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+        <div class="contact__photos">
+          <img src="assets/img/usa-1.jpg" width="600" height="800" loading="lazy" alt="Karakat during her summer in the USA" data-i18n-alt="contact.alt1">
+          <img src="assets/img/usa-2.jpg" width="600" height="800" loading="lazy" alt="Another memory from the USA" data-i18n-alt="contact.alt2">
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVACY -->
+    <section data-section="privacy" id="privacy" class="privacy">
+      <div class="container">
+        <h2 data-i18n="privacy.title">Privacy</h2>
+        <p data-i18n="privacy.text"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; <span id="year">2026</span> Karakat Zhaslan</span>
+    <a href="#privacy" data-i18n="privacy.title">Privacy</a>
+    <a href="#about" data-i18n="footer.top">Back to top</a>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
