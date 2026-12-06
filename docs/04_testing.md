@@ -61,7 +61,7 @@ All defects below were really found during development; each was fixed and re-te
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 
-- HTTPS: the site is served by InfinityFree with its free SSL certificate; `src/.htaccess` redirects `http://` to `https://`. Every asset is loaded from the same site with a relative path, and all external links use `https://` (T-13).
+- HTTPS: the site is served by InfinityFree; free subdomains such as karakat-zhaslan.free.nf are covered by InfinityFree's system-wide certificate; `src/.htaccess` redirects `http://` to `https://`. Every asset is loaded from the same site with a relative path, and all external links use `https://` (T-13).
 - Security headers: Content-Security-Policy (only own scripts, styles, fonts and images; no inline scripts), `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options`, `Permissions-Policy`. Tested locally with the same CSP header: no violations.
 - Input validation: the site has no forms and no server code, so there is no user input to validate. The only stored value, the language code read from `localStorage`, is checked against the list kk/ru/en before use, and all texts are inserted with `textContent` (never `innerHTML`), so translated text cannot inject HTML.
 - Secrets: the repository is public; no passwords, tokens, FTP data or test logins are stored. T-19 searches the full git history for them: no matches.

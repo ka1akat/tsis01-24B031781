@@ -1,4 +1,4 @@
-URL: https://SITE-URL-PENDING
+URL: https://karakat-zhaslan.free.nf
 Commit: v1.0 (SHA-PENDING)
 Test credentials: not required (the site has no login)
 Known limitations:
