@@ -40,7 +40,7 @@ Non-functional requirements: NFR-01 - T-07; NFR-02 - T-14, manual tests; NFR-03 
 
 ## Manual user testing
 
-Manual testing with another person (M-01, 6 December 2026): a friend tested the live site on her own iPhone 15 Pro Max in Safari. She switched between the three languages, scrolled through all sections and tapped the subject cards. Everything was readable, but she noticed that the circles on the subject cards lagged and flickered. This became defect D-15 and was fixed the same day.
+Manual testing with another person (M-01, 6 December 2026): a friend tested the live site on her own iPhone 15 Pro Max in Safari. She switched between the three languages, scrolled through all sections and tapped the subject cards. Everything was readable, but she noticed that the circles on the subject cards lagged and flickered. This became defect D-15 and was fixed the same day. After the fix she opened the site again on the same phone and confirmed that the cards now switch smoothly with no lag (re-check PASS).
 
 ## Defects and corrections
 
@@ -58,7 +58,7 @@ All defects below were really found during development; each was fixed and re-te
 - D-11 The camera-style photo viewer cropped portrait photos so much that I was not visible (found by me). Reverted to the 3D stack (commit 313ecbf).
 - D-13 The desktop wireframe SVG was not valid XML: the text "[<-] [->]" contains a raw "<", so the file did not open on GitHub or in the report. Found when building the PDF report (broken image). Fix: the characters are escaped (`&lt;`, `&gt;`); the file now parses as XML.
 - D-14 On the live site the security headers were missing (test T-21-web FAIL): the Upload & Unzip tool of the InfinityFree File Manager did not create the hidden `.htaccess` file. Fix: `.htaccess` created in `htdocs` by hand with the same content; re-test PASS - all headers are sent and the site works under the CSP.
-- D-15 Found in the manual test M-01: on an iPhone 15 Pro Max (Safari) the circles on the subject cards lagged and flickered. Cause: the cards still used 3D layers (`transform-style: preserve-3d`, `backface-visibility: hidden`) on phones, which Safari repaints while scrolling. Fix: on touch screens and narrow screens the cards are flat 2D layers and only cross-fade. Automated re-test T-04 and T-12 PASS.
+- D-15 Found in the manual test M-01: on an iPhone 15 Pro Max (Safari) the circles on the subject cards lagged and flickered. Cause: the cards still used 3D layers (`transform-style: preserve-3d`, `backface-visibility: hidden`) on phones, which Safari repaints while scrolling. Fix: on touch screens and narrow screens the cards are flat 2D layers and only cross-fade. Automated re-test T-04 and T-12 PASS; manual re-check by the same person on the same iPhone PASS.
 - D-12 Wrong facts in AI-generated text: major written as Computer Science instead of Information Systems, too much focus on DevOps, a hobby I did not want listed. Found by me when reading the preview; corrected in all three languages.
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
