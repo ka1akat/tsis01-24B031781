@@ -16,7 +16,7 @@ The technical checks were done with automated tests in a real browser: three-lan
 
 ## Remaining limitations
 
-- Automated tests run only in Chrome; Safari and phones are checked by hand.
+- Automated tests run only in Chrome; Safari and phones were checked by hand, by me and by a friend on her iPhone, whose test found a real lag on the subject cards.
 - Without JavaScript the site shows only the English version.
 - The page is long, and on slow mobile internet the photos need time to load.
 - The review was done by the same AI that wrote the code, so I checked each finding with tools.
