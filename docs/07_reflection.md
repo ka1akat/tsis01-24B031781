@@ -23,4 +23,4 @@ The technical checks were done with automated tests in a real browser: three-lan
 
 ## Next improvement
 
-Next, I want to add a projects page with screenshots and short case studies for each project, so recruiters can see what I really built. I would also like to learn enough HTML, CSS and JavaScript to change the site without AI, because now I understand how it is organised: one file for texts, one for styles and one for behaviour.
+Next, I want to add a projects page with screenshots and short case studies for each project, so recruiters can see what I really built. I already know HTML, CSS and JavaScript from my Web Development course, so I also want to maintain the site myself without AI: the structure is simple - one file for texts in three languages, one for styles and one for behaviour - so I can update texts and add new projects on my own.

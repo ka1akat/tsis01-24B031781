@@ -14,7 +14,7 @@ https://karakat-zhaslan.infinityfree.io
 
 ## Release tag
 
-`v1.0` - full commit SHA: SHA-PENDING (from `git rev-parse v1.0`).
+`v1.0` marks the graded commit. Its full 40-character SHA (from `git rev-parse v1.0`) is entered in the submission form.
 
 ## Launch date
 

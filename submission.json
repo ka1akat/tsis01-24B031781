@@ -13,5 +13,9 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Automated tests run in Chrome only; Safari and an iPhone were checked manually",
+    "Without JavaScript only the English version is shown",
+    "Free hosting has daily traffic limits"
+  ]
 }

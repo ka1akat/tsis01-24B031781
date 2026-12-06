@@ -1,7 +1,7 @@
 URL: https://karakat-zhaslan.infinityfree.io
-Commit: v1.0 (SHA-PENDING)
+Commit: v1.0
 Test credentials: not required (the site has no login)
 Known limitations:
-- Automated tests run in Chrome only; Safari and a phone were checked manually.
+- Automated tests run in Chrome only; Safari and an iPhone were checked manually (test M-01).
 - Without JavaScript only the English version is shown.
 - InfinityFree free hosting has daily traffic limits and may show a browser check page to first-time visitors.

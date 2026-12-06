@@ -5,7 +5,7 @@
     "category": "language",
     "steps": "Open home and click KK",
     "expected": "All text in Kazakh and html lang=kk",
-    "actual": "html lang=kk; 416 Kazakh-specific letters on the page; about title 'Сәлем, мен Қарақатпын!'",
+    "actual": "html lang=kk; 428 Kazakh-specific letters on the page; about title 'Сәлем, мен Қарақатпын!'",
     "result": "PASS",
     "evidence": "docs/evidence/t01-kk-local.png",
     "date": "2026-12-06"
