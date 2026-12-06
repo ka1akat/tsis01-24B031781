@@ -10,10 +10,10 @@ for name in ["results-local.json", "results-deployed.json"]:
     for r in json.load(open(path, encoding="utf-8")):
         if name == "results-deployed.json":
             r["test_id"] = r["test_id"].replace("T-", "D-") if False else r["test_id"]
-        fix = ""
+        fix = r.get("fix", "")
         if name == "results-local.json" and first.get(r["test_id"], {}).get("result") == "FAIL":
             fix = "First run FAIL: " + first[r["test_id"]]["actual"] + " -> removed redundant role=list from <ul> (commit 7b69dcd), re-run PASS"
-        rows.append([r["test_id"] + ("" if name == "results-local.json" else "-web"), r["ac_id"], r["category"], r["steps"], r["expected"],
+        rows.append([r["test_id"], r["ac_id"], r["category"], r["steps"], r["expected"],
                      r["actual"], r["result"], r["date"], r["evidence"] or "tests/" + name, fix])
 manual = os.path.join(ROOT, "tests", "manual.csv")
 if os.path.exists(manual):

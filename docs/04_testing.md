@@ -8,7 +8,7 @@ The script `tests/site_check.py` opens the site in a real Chromium-based browser
 - axe-core 4.10.3 - automated accessibility rules (WCAG);
 - html-validate 9.4.1 - HTML validation.
 
-The same script is run against the local copy (`src/` served on localhost) and, after deployment, against the public HTTPS address. Results are saved as JSON in `tests/` and converted to `docs/tests.csv` by `tests/make_tests_csv.py`.
+The same checks were run against the local copy (`src/` served on localhost) and, after deployment, against the public HTTPS address. The automated script cannot reach InfinityFree from the build environment (the host is blocked there), so the deployed checks (rows `*-web`) were run with the same assertions as a script inside the built-in browser of the Claude desktop app on the live page. Results are saved as JSON in `tests/` and converted to `docs/tests.csv` by `tests/make_tests_csv.py`.
 
 What the automated tests cover:
 - three-language switching, `<html lang>`, page title and Kazakh letters (T-01, T-02);
@@ -57,6 +57,7 @@ All defects below were really found during development; each was fixed and re-te
 - D-10 axe-core: `aria-allowed-role` (minor) on six subject cards. Fixed during the agentic review (R-05, commit 877b90f); axe-core now reports 0 violations.
 - D-11 The camera-style photo viewer cropped portrait photos so much that I was not visible (found by me). Reverted to the 3D stack (commit 313ecbf).
 - D-13 The desktop wireframe SVG was not valid XML: the text "[<-] [->]" contains a raw "<", so the file did not open on GitHub or in the report. Found when building the PDF report (broken image). Fix: the characters are escaped (`&lt;`, `&gt;`); the file now parses as XML.
+- D-14 On the live site the security headers were missing (test T-21-web FAIL): the Upload & Unzip tool of the InfinityFree File Manager did not create the hidden `.htaccess` file. Fix: `.htaccess` created in `htdocs` by hand with the same content; re-test PASS - all headers are sent and the site works under the CSP.
 - D-12 Wrong facts in AI-generated text: major written as Computer Science instead of Information Systems, too much focus on DevOps, a hobby I did not want listed. Found by me when reading the preview; corrected in all three languages.
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup

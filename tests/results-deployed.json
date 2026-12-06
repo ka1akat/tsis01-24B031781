@@ -1,0 +1,113 @@
+[
+  {
+    "test_id": "T-01-web",
+    "ac_id": "AC-01",
+    "category": "deployed",
+    "steps": "Open the live site, click KK",
+    "expected": "Kazakh text, html lang=kk",
+    "actual": "html lang=kk; title 'Қарақат Жаслан - ҚБТУ, «Ақпараттық жүйелер» студенті'; nav 'Байланыс'",
+    "result": "PASS",
+    "date": "2026-12-06",
+    "evidence": "docs/evidence/deployed-mobile-ru.jpg; checked in the built-in browser of the Claude desktop app (Chromium) with a script run on the live page"
+  },
+  {
+    "test_id": "T-02-web",
+    "ac_id": "AC-02",
+    "category": "deployed",
+    "steps": "Click RU, then EN",
+    "expected": "Text, title and html lang change",
+    "actual": "RU: lang=ru, nav 'Контакты'; EN: lang=en, title 'Karakat Zhaslan - Information Systems student at KBTU', nav 'Contact'",
+    "result": "PASS",
+    "date": "2026-12-06",
+    "evidence": "docs/evidence/deployed-mobile-ru.jpg; checked in the built-in browser of the Claude desktop app (Chromium) with a script run on the live page"
+  },
+  {
+    "test_id": "T-07-web",
+    "ac_id": "AC-07",
+    "category": "deployed",
+    "steps": "Viewport 375x812 (mobile emulation), switch kk/ru/en, tap the menu",
+    "expected": "No horizontal scroll, menu opens",
+    "actual": "horizontal scroll kk/ru/en: false/false/false; menu opened, aria-expanded=true",
+    "result": "PASS",
+    "date": "2026-12-06",
+    "evidence": "docs/evidence/deployed-mobile-ru.jpg; checked in the built-in browser of the Claude desktop app (Chromium) with a script run on the live page"
+  },
+  {
+    "test_id": "T-08-web",
+    "ac_id": "AC-08",
+    "category": "deployed",
+    "steps": "Click RU, read localStorage",
+    "expected": "Language saved",
+    "actual": "localStorage site-lang = 'ru'",
+    "result": "PASS",
+    "date": "2026-12-06",
+    "evidence": "docs/evidence/deployed-mobile-ru.jpg; checked in the built-in browser of the Claude desktop app (Chromium) with a script run on the live page"
+  },
+  {
+    "test_id": "T-10-web",
+    "ac_id": "",
+    "category": "deployed",
+    "steps": "Read data-testid and data-section markers on the live page",
+    "expected": "All checker markers present",
+    "actual": "testids menu, lang-kk, lang-ru, lang-en; sections intro, education, subjects, activities, projects, plans, contact, privacy",
+    "result": "PASS",
+    "date": "2026-12-06",
+    "evidence": "docs/evidence/deployed-mobile-ru.jpg; checked in the built-in browser of the Claude desktop app (Chromium) with a script run on the live page"
+  },
+  {
+    "test_id": "T-11-web",
+    "ac_id": "",
+    "category": "deployed",
+    "steps": "Check alt text of every image in kk/ru/en",
+    "expected": "No image without alt",
+    "actual": "0 images without alt in each language",
+    "result": "PASS",
+    "date": "2026-12-06",
+    "evidence": "docs/evidence/deployed-mobile-ru.jpg; checked in the built-in browser of the Claude desktop app (Chromium) with a script run on the live page"
+  },
+  {
+    "test_id": "T-13-web",
+    "ac_id": "",
+    "category": "deployed",
+    "steps": "List all loaded resources and fetch the main files",
+    "expected": "All files load over HTTPS, no http:// resources",
+    "actual": "19 resources, 0 insecure; style.css, i18n.js, main.js, early.js, sticker, favicon, font: HTTP 200",
+    "result": "PASS",
+    "date": "2026-12-06",
+    "evidence": "docs/evidence/deployed-mobile-ru.jpg; checked in the built-in browser of the Claude desktop app (Chromium) with a script run on the live page"
+  },
+  {
+    "test_id": "T-20-web",
+    "ac_id": "",
+    "category": "deployed",
+    "steps": "Open https://karakat-zhaslan.infinityfree.io",
+    "expected": "Site opens over HTTPS",
+    "actual": "https:, HTTP 200",
+    "result": "PASS",
+    "date": "2026-12-06",
+    "evidence": "docs/evidence/deployed-mobile-ru.jpg; checked in the built-in browser of the Claude desktop app (Chromium) with a script run on the live page"
+  },
+  {
+    "test_id": "T-21-web",
+    "ac_id": "",
+    "category": "security",
+    "steps": "Read the response headers of the live page",
+    "expected": "Content-Security-Policy, X-Content-Type-Options, Referrer-Policy and X-Frame-Options are sent",
+    "actual": "Content-Security-Policy, X-Content-Type-Options: nosniff, Referrer-Policy: strict-origin-when-cross-origin, X-Frame-Options: SAMEORIGIN, Permissions-Policy sent; woff2 served as font/woff2; with the CSP active the cut-out name (7 letters), fonts and scripts work and the console has no errors from the site itself",
+    "result": "PASS",
+    "date": "2026-12-06",
+    "evidence": "docs/evidence/deployed-mobile-ru.jpg; checked in the built-in browser of the Claude desktop app (Chromium) with a script run on the live page",
+    "fix": "First run FAIL: no headers - .htaccess was not created by Upload & Unzip (hidden file). Fix: .htaccess created in htdocs by hand with the same content (828 B); re-run PASS"
+  },
+  {
+    "test_id": "T-22-web",
+    "ac_id": "",
+    "category": "security",
+    "steps": "Request the folder https://karakat-zhaslan.infinityfree.io/assets/",
+    "expected": "No directory listing",
+    "actual": "The server refuses the listing (403, redirect to the InfinityFree error page); the redirect itself is blocked by the CSP",
+    "result": "PASS",
+    "date": "2026-12-06",
+    "evidence": "docs/evidence/deployed-mobile-ru.jpg; checked in the built-in browser of the Claude desktop app (Chromium) with a script run on the live page"
+  }
+]
