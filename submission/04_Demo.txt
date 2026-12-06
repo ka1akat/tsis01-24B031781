@@ -1,4 +1,4 @@
-URL: https://karakat-zhaslan.free.nf
+URL: https://karakat-zhaslan.infinityfree.io
 Commit: v1.0 (SHA-PENDING)
 Test credentials: not required (the site has no login)
 Known limitations:

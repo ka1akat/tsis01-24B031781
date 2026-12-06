@@ -12,7 +12,7 @@ Instructions for any AI coding assistant working on this repository.
 
 - Preview: `cd src && python3 -m http.server 8000`
 - Tests: `cd tests && npm install && cd .. && python3 tests/site_check.py` (all tests must pass before a commit)
-- Tests on the live site: `python3 tests/site_check.py https://karakat-zhaslan.free.nf`
+- Tests on the live site: `python3 tests/site_check.py https://karakat-zhaslan.infinityfree.io`
 - Rebuild the test table: `python3 tests/make_tests_csv.py`
 
 ## Conventions

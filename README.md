@@ -11,7 +11,7 @@ A personal website in Kazakh, Russian and English, built through a documented vi
 
 ## Links
 
-- Website: https://karakat-zhaslan.free.nf
+- Website: https://karakat-zhaslan.infinityfree.io
 - Repository: https://github.com/ka1akat/tsis01-24B031781
 - Vibe-coding platform: Claude (claude.ai, model Claude Opus 5.5) - see `ai/` and `docs/05_ai_review.md`
 
@@ -35,7 +35,7 @@ python3 -m http.server 8000      # then open http://localhost:8000
 pip install playwright && python3 -m playwright install chromium
 cd tests && npm install && cd ..
 python3 tests/site_check.py                      # local copy
-python3 tests/site_check.py https://karakat-zhaslan.free.nf   # deployed site
+python3 tests/site_check.py https://karakat-zhaslan.infinityfree.io   # deployed site
 python3 tests/make_tests_csv.py                  # rebuild docs/tests.csv
 ```
 
