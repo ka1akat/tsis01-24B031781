@@ -1,0 +1,2 @@
+test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+M-01,AC-04,manual (another person),"A friend opened the live site on her own iPhone 15 Pro Max (Safari), switched languages, scrolled all sections and tapped the subject cards","Site readable on her phone, cards flip smoothly","Everything worked, but the circles (badges) on the subject cards lagged/flickered when she tapped and scrolled",FAIL,2026-12-06,docs/04_testing.md (D-15),"D-15: on phones the cards now use flat 2D layers (no preserve-3d / backface-visibility); re-check by the same person pending"
