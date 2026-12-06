@@ -116,6 +116,8 @@ const I18N = {
     "plans.2.text": "Continue my studies with a master's degree in China. I have already started learning Chinese.",
     "plans.3.title": "Grow in IT",
     "plans.3.text": "Keep learning in every internship and project, and later work at a strong IT company.",
+    "plans.4.title": "Travel around the world",
+    "plans.4.text": "See as many countries as I can, meet new people and cultures. The USA was only the beginning.",
 
     "contact.pill": "Contact",
     "contact.title": "Get in touch",
@@ -237,6 +239,8 @@ const I18N = {
     "plans.2.text": "Продолжить учёбу в магистратуре в Китае. Я уже начала изучать китайский язык.",
     "plans.3.title": "Расти в IT",
     "plans.3.text": "Учиться на каждой стажировке и в каждом проекте, а потом работать в сильной IT-компании.",
+    "plans.4.title": "Путешествовать по миру",
+    "plans.4.text": "Увидеть как можно больше стран, узнать новых людей и культуры. Америка была только началом.",
 
     "contact.pill": "Контакты",
     "contact.title": "Связаться со мной",
@@ -358,6 +362,8 @@ const I18N = {
     "plans.2.text": "Оқуымды Қытайда магистратурада жалғастыру. Қытай тілін үйрене бастадым.",
     "plans.3.title": "IT саласында өсу",
     "plans.3.text": "Әр тағылымдама мен жобада үйрене беру, кейін мықты IT-компанияда жұмыс істеу.",
+    "plans.4.title": "Әлемді аралау",
+    "plans.4.text": "Мүмкіндігінше көп елді көріп, жаңа адамдармен және мәдениеттермен танысу. Америка тек бастамасы болды.",
 
     "contact.pill": "Байланыс",
     "contact.title": "Хабарласыңыз",
